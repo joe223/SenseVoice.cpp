@@ -1,0 +1,53 @@
+sense_voice_small_init_from_file_with_params_no_state: loading model from 'models/sense-voice-small-q4_k.gguf'
+sense_voice_init_with_params_no_state: use gpu    = 0
+sense_voice_init_with_params_no_state: flash attn = 0
+sense_voice_init_with_params_no_state: gpu_device = 0
+sense_voice_init_with_params_no_state: devices    = 3
+sense_voice_init_with_params_no_state: backends   = 3
+sense_voice_model_load: version:      3
+sense_voice_model_load: alignment:   32
+sense_voice_model_load: data offset: 423680
+sense_voice_model_load: loading model
+sense_voice_model_load: n_vocab = 25055
+sense_voice_model_load: n_encoder_hidden_state = 512
+sense_voice_model_load: n_encoder_linear_units = 2048
+sense_voice_model_load: n_encoder_attention_heads  = 4
+sense_voice_model_load: n_encoder_layers = 50
+sense_voice_model_load: n_mels  = 80
+sense_voice_model_load: ftype  = 12
+sense_voice_model_load: vocab[25055] loaded
+sense_voice_model_load: CPU total size =   181.86 MB
+sense_voice_model_load: n_tensors: 1212
+sense_voice_model_load: load SenseVoiceSmall takes 0.092000 second 
+sense_voice_backend_init: using BLAS backend
+sense_voice_backend_init: using CPU backend
+sense_voice_init_state: kv pad  size  =    3.67 MB
+sense_voice_init_state: compute buffer (encoder)   =    3.09 MB
+sense_voice_init_state: compute buffer (encoder)   =   14.04 MB
+sense_voice_init_state: compute buffer (decoder)   =    7.94 MB
+
+system_info: n_threads = 4 / 10 | AVX = 0 | AVX2 = 0 | AVX512 = 0 | FMA = 0 | NEON = 1 | ARM_FMA = 1 | F16C = 0 | FP16_VA = 1 | WASM_SIMD = 0 | SSE3 = 0 | SSSE3 = 0 | VSX = 0 | COREML = 0 | OPENVINO = 0
+
+main: processing audio (960512 samples, 60.03200 sec) , 4 threads, 1 processors, lang = zh...
+
+
+main: decoder audio use 3.367120 s, rtf is 0.056089. 
+
+[0.22-2.34] <|zh|><|NEUTRAL|><|Speech|><|withitn|>欢迎来到明威的AI播客。
+[2.78-6.78] <|zh|><|NEUTRAL|><|BGM|><|withitn|>今天呢我们要来为你深入拆解一下红杉资本。
+[7.26-11.30] <|zh|><|NEUTRAL|><|BGM|><|withitn|>对，就是那个square capital，他们对于人工智慧。
+[11.46-14.56] <|zh|><|NEUTRAL|><|BGM|><|withitn|>也就是AI最新的一些趋势观察。
+[14.94-15.26] <|zh|><|EMO_UNKNOWN|><|Speech|><|withitn|>呜。
+[15.87-24.54] <|zh|><|NEUTRAL|><|BGM|><|withitn|>他们的合伙人啊最近在一场活动上分享了不少东西，像是市场有多大啦，发展有多快，未来可能往哪走？
+[24.83-29.41] <|zh|><|HAPPY|><|BGM|><|withitn|>对，这些都是大家很关心的议题。没错，所以我们今天的任务。
+[29.57-30.91] <|zh|><|NEUTRAL|><|BGM|><|withitn|>很简单，就是。
+[31.14-35.58] <|zh|><|NEUTRAL|><|BGM|><|withitn|>当你把这次分享里面最精华最重要的观点。
+[35.78-37.06] <|zh|><|NEUTRAL|><|BGM|><|withitn|>把它萃取出来。
+[37.54-41.86] <|zh|><|NEUTRAL|><|BGM|><|withitn|>那你能够很快的理解，哎，AI到底为什么这么关键。
+[42.02-43.97] <|zh|><|NEUTRAL|><|BGM|><|withitn|>进展速度为什么这么吓人？
+[44.42-44.86] <|zh|><|NEUTRAL|><|Speech|><|withitn|>还有。
+[45.06-47.71] <|zh|><|NEUTRAL|><|BGM|><|withitn|>那个真正的价值可能会在那里出现。
+[47.94-49.98] <|zh|><|NEUTRAL|><|BGM|><|withitn|>嗯，了解他们一开始。
+[50.18-52.35] <|zh|><|NEUTRAL|><|BGM|><|withitn|>诶，就丢出一个蛮惊人的对比。
+[52.67-56.77] <|zh|><|NEUTRAL|><|BGM|><|withitn|>哦，是什么？他们说AI服务的这个市场起点呢。
+[57.18-60.03] <|zh|><|NEUTRAL|><|BGM|><|withitn|>可能比当年那个云端转型刚开。

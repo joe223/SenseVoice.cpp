@@ -1,0 +1,155 @@
+whisper_init_from_file_with_params_no_state: loading model from 'models/ggml-base.bin'
+whisper_init_with_params_no_state: use gpu    = 1
+whisper_init_with_params_no_state: flash attn = 1
+whisper_init_with_params_no_state: gpu_device = 0
+whisper_init_with_params_no_state: dtw        = 0
+ggml_metal_device_init: tensor API disabled for pre-M5 and pre-A19 devices
+ggml_metal_library_init: using embedded metal library
+ggml_metal_library_init: loaded in 0.035 sec
+ggml_metal_rsets_init: creating a residency set collection (keep_alive = 180 s)
+ggml_metal_device_init: GPU name:   Apple M1 Pro
+ggml_metal_device_init: GPU family: MTLGPUFamilyApple7  (1007)
+ggml_metal_device_init: GPU family: MTLGPUFamilyCommon3 (3003)
+ggml_metal_device_init: GPU family: MTLGPUFamilyMetal4  (5002)
+ggml_metal_device_init: simdgroup reduction   = true
+ggml_metal_device_init: simdgroup matrix mul. = true
+ggml_metal_device_init: has unified memory    = true
+ggml_metal_device_init: has bfloat            = true
+ggml_metal_device_init: has tensor            = false
+ggml_metal_device_init: use residency sets    = true
+ggml_metal_device_init: use shared buffers    = true
+ggml_metal_device_init: recommendedMaxWorkingSetSize  = 26800.60 MB
+whisper_init_with_params_no_state: devices    = 3
+whisper_init_with_params_no_state: backends   = 3
+whisper_model_load: loading model
+whisper_model_load: n_vocab       = 51865
+whisper_model_load: n_audio_ctx   = 1500
+whisper_model_load: n_audio_state = 512
+whisper_model_load: n_audio_head  = 8
+whisper_model_load: n_audio_layer = 6
+whisper_model_load: n_text_ctx    = 448
+whisper_model_load: n_text_state  = 512
+whisper_model_load: n_text_head   = 8
+whisper_model_load: n_text_layer  = 6
+whisper_model_load: n_mels        = 80
+whisper_model_load: ftype         = 1
+whisper_model_load: qntvr         = 0
+whisper_model_load: type          = 2 (base)
+whisper_model_load: adding 1608 extra tokens
+whisper_model_load: n_langs       = 99
+whisper_model_load:        Metal total size =   147.37 MB
+whisper_model_load: model size    =  147.37 MB
+whisper_backend_init_gpu: device 0: Metal (type: 1)
+whisper_backend_init_gpu: found GPU device 0: Metal (type: 1, cnt: 0)
+whisper_backend_init_gpu: using Metal backend
+ggml_metal_init: allocating
+ggml_metal_init: found device: Apple M1 Pro
+ggml_metal_init: picking default device: Apple M1 Pro
+ggml_metal_init: use fusion         = true
+ggml_metal_init: use concurrency    = true
+ggml_metal_init: use graph optimize = true
+whisper_backend_init: using BLAS backend
+whisper_init_state: kv self size  =    6.29 MB
+whisper_init_state: kv cross size =   18.87 MB
+whisper_init_state: kv pad  size  =    3.15 MB
+whisper_init_state: compute buffer (conv)   =   17.24 MB
+whisper_init_state: compute buffer (encode) =   26.31 MB
+whisper_init_state: compute buffer (cross)  =   10.81 MB
+whisper_init_state: compute buffer (decode) =   97.29 MB
+
+system_info: n_threads = 4 / 10 | WHISPER : COREML = 0 | OPENVINO = 0 | Metal : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+main: processing 'test_assets/cn_3min.wav' (2880512 samples, 180.0 sec), 4 threads, 1 processors, 5 beams + best of 5, lang = zh, task = transcribe, timestamps = 1 ...
+
+
+[00:00:00.000 --> 00:00:02.520]  欢迎来到名为的AI波克
+[00:00:02.520 --> 00:00:06.960]  今天我们要来为你深入拆解一下红山资本
+[00:00:06.960 --> 00:00:09.160]  对 就是那个Square Capital
+[00:00:09.160 --> 00:00:11.280]  他们对于人工智慧
+[00:00:11.280 --> 00:00:14.640]  也就是AI最新的一些趋势观察
+[00:00:14.640 --> 00:00:19.840]  他们的合伙人最近在一场活动上分享了不少东西
+[00:00:19.840 --> 00:00:23.240]  像是市场有多大 发展有多快
+[00:00:23.240 --> 00:00:24.640]  未来可能往哪走
+[00:00:24.640 --> 00:00:27.040]  对 这些都是大家很关心的议题
+[00:00:27.040 --> 00:00:30.200]  没错 所以我们今天的任务很简单
+[00:00:30.200 --> 00:00:35.600]  就是帮你把这次分享里面最精华最重要的观点
+[00:00:35.600 --> 00:00:37.400]  把它脆取出来
+[00:00:37.400 --> 00:00:39.320]  那你能够很快的理解
+[00:00:39.320 --> 00:00:41.880]  AI到底为什么这么关键
+[00:00:41.880 --> 00:00:44.280]  进展速度为什么这么吓人
+[00:00:44.280 --> 00:00:48.000]  还有真正的价值可能会在哪里出现
+[00:00:48.000 --> 00:00:48.920]  了解
+[00:00:48.920 --> 00:00:52.560]  他们一开始就丢出一个蛮惊人的对比
+[00:00:52.560 --> 00:00:53.880]  是什么
+[00:00:53.880 --> 00:00:57.120]  他们说AI服务的这个市场起点
+[00:00:57.120 --> 00:01:01.280]  可能比当年那个云端转型刚开始的时候
+[00:01:01.280 --> 00:01:03.000]  至少大上十倍
+[00:01:03.000 --> 00:01:04.800]  十倍 哇
+[00:01:04.800 --> 00:01:08.720]  云端现在已经是个四千亿美金的市场了
+[00:01:08.720 --> 00:01:11.720]  对啊 而且AI不只看服务
+[00:01:11.720 --> 00:01:15.760]  他们连软体这块大饼都觉得会被颠覆
+[00:01:15.760 --> 00:01:17.160]  这个格局听起来
+[00:01:17.160 --> 00:01:18.160]  你真的很不一样
+[00:01:18.160 --> 00:01:18.920]  没错
+[00:01:18.920 --> 00:01:22.440]  这个十倍云端的比喻确实有冲击力
+[00:01:22.440 --> 00:01:24.960]  马上就让人感觉到那个规模感
+[00:01:24.960 --> 00:01:28.280]  那至于为什么是现在这个时间点爆发
+[00:01:28.280 --> 00:01:31.960]  红山他们其实归纳了几个关键要素都到位了
+[00:01:31.960 --> 00:01:32.560]  像是
+[00:01:32.560 --> 00:01:36.520]  像是运算能力 网路基础 数据量
+[00:01:36.520 --> 00:01:38.640]  还有可用的人才
+[00:01:38.640 --> 00:01:41.440]  这些条件终于都凑起了
+[00:01:41.440 --> 00:01:44.240]  所以AI的到来感觉不只是必然
+[00:01:44.240 --> 00:01:46.440]  甚至有点破在没结了
+[00:01:46.440 --> 00:01:47.520]  条件承守了
+[00:01:47.520 --> 00:01:48.000]  对
+[00:01:48.000 --> 00:01:51.000]  而且更让人注意的是那个发展速度
+[00:01:51.000 --> 00:01:52.200]  快的吓人
+[00:01:52.200 --> 00:01:53.440]  这一点我也很有感
+[00:01:53.440 --> 00:01:57.200]  红山认为这背后是因为资讯传播的
+[00:01:57.200 --> 00:01:59.960]  他们用了个词叫物理定律改变了
+[00:01:59.960 --> 00:02:01.360]  物理定律 这怎么说
+[00:02:01.360 --> 00:02:04.360]  以前像Sales Force那样的公司
+[00:02:04.360 --> 00:02:07.000]  可能要花很多力气去做行销
+[00:02:07.000 --> 00:02:07.960]  大家才知道
+[00:02:07.960 --> 00:02:10.600]  哦 云端是什么 有什么好处
+[00:02:10.600 --> 00:02:12.560]  但你看现在的插GPT
+[00:02:12.560 --> 00:02:14.640]  对对 几乎是一夜之间
+[00:02:14.640 --> 00:02:15.480]  没错
+[00:02:15.480 --> 00:02:17.000]  透过社群平台
+[00:02:17.000 --> 00:02:19.800]  像Rated 以前的Twitter
+[00:02:19.800 --> 00:02:23.240]  还有全球将近56亿的网络用户
+[00:02:23.240 --> 00:02:25.920]  资讯刷一下就扩散出去了
+[00:02:25.920 --> 00:02:27.600]  那个技术采用的轨道
+[00:02:27.600 --> 00:02:29.640]  感觉几乎是畅通无组
+[00:02:29.640 --> 00:02:31.640]  这就大大加速了整个进程
+[00:02:31.640 --> 00:02:32.680]  了解了解
+[00:02:32.680 --> 00:02:34.240]  得是基础打好了
+[00:02:34.240 --> 00:02:36.720]  然后资讯高速公路也铺好了
+[00:02:36.720 --> 00:02:38.080]  所以车速就标起来了
+[00:02:38.080 --> 00:02:39.360]  就是这个意思
+[00:02:39.360 --> 00:02:40.320]  又快有抹
+[00:02:40.320 --> 00:02:42.080]  那在这种快速变化的局势下
+[00:02:42.080 --> 00:02:45.120]  我想身为关注这个领域的迷
+[00:02:45.120 --> 00:02:46.760]  最想知道的可能是
+[00:02:46.760 --> 00:02:48.480]  机会到底在哪里
+[00:02:48.480 --> 00:02:50.080]  价值会怎么产生
+[00:02:50.080 --> 00:02:52.320]  红山对这个看法好像很明确
+[00:02:52.320 --> 00:02:53.760]  非常堵定
+[00:02:53.760 --> 00:02:55.880]  他们认为主要的价值
+[00:02:55.880 --> 00:02:57.760]  会出现在应用层
+[00:02:57.760 --> 00:02:58.360]  应用层
+[00:02:58.360 --> 00:02:58.920]  对
+[00:02:58.920 --> 00:02:59.880]  他们回顾过去
+output_txt: saving output to 'test_assets/cn_3min.wav.txt'
+
+whisper_print_timings:     load time =    89.88 ms
+whisper_print_timings:     fallbacks =   0 p /   0 h
+whisper_print_timings:      mel time =    68.49 ms
+whisper_print_timings:   sample time =  2119.38 ms /  4720 runs (     0.45 ms per run)
+whisper_print_timings:   encode time =   542.52 ms /     7 runs (    77.50 ms per run)
+whisper_print_timings:   decode time =     3.93 ms /     1 runs (     3.93 ms per run)
+whisper_print_timings:   batchd time =  4002.10 ms /  4687 runs (     0.85 ms per run)
+whisper_print_timings:   prompt time =    92.05 ms /  1266 runs (     0.07 ms per run)
+whisper_print_timings:    total time =  7094.16 ms
+ggml_metal_free: deallocating

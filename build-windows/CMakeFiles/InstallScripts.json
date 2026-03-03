@@ -1,0 +1,12 @@
+{
+	"InstallScripts" : 
+	[
+		"/Users/bytedance/git/SenseVoice.cpp/build-windows/cmake_install.cmake",
+		"/Users/bytedance/git/SenseVoice.cpp/build-windows/sense-voice/csrc/third-party/ggml/cmake_install.cmake",
+		"/Users/bytedance/git/SenseVoice.cpp/build-windows/sense-voice/csrc/third-party/ggml/src/cmake_install.cmake",
+		"/Users/bytedance/git/SenseVoice.cpp/build-windows/sense-voice/csrc/third-party/ggml/src/ggml-cpu/cmake_install.cmake",
+		"/Users/bytedance/git/SenseVoice.cpp/build-windows/sense-voice/cmake_install.cmake",
+		"/Users/bytedance/git/SenseVoice.cpp/build-windows/sense-voice/csrc/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

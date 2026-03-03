@@ -1,0 +1,97 @@
+whisper_init_from_file_with_params_no_state: loading model from 'models/ggml-base.bin'
+whisper_init_with_params_no_state: use gpu    = 1
+whisper_init_with_params_no_state: flash attn = 1
+whisper_init_with_params_no_state: gpu_device = 0
+whisper_init_with_params_no_state: dtw        = 0
+ggml_metal_device_init: tensor API disabled for pre-M5 and pre-A19 devices
+ggml_metal_library_init: using embedded metal library
+ggml_metal_library_init: loaded in 0.039 sec
+ggml_metal_rsets_init: creating a residency set collection (keep_alive = 180 s)
+ggml_metal_device_init: GPU name:   Apple M1 Pro
+ggml_metal_device_init: GPU family: MTLGPUFamilyApple7  (1007)
+ggml_metal_device_init: GPU family: MTLGPUFamilyCommon3 (3003)
+ggml_metal_device_init: GPU family: MTLGPUFamilyMetal4  (5002)
+ggml_metal_device_init: simdgroup reduction   = true
+ggml_metal_device_init: simdgroup matrix mul. = true
+ggml_metal_device_init: has unified memory    = true
+ggml_metal_device_init: has bfloat            = true
+ggml_metal_device_init: has tensor            = false
+ggml_metal_device_init: use residency sets    = true
+ggml_metal_device_init: use shared buffers    = true
+ggml_metal_device_init: recommendedMaxWorkingSetSize  = 26800.60 MB
+whisper_init_with_params_no_state: devices    = 3
+whisper_init_with_params_no_state: backends   = 3
+whisper_model_load: loading model
+whisper_model_load: n_vocab       = 51865
+whisper_model_load: n_audio_ctx   = 1500
+whisper_model_load: n_audio_state = 512
+whisper_model_load: n_audio_head  = 8
+whisper_model_load: n_audio_layer = 6
+whisper_model_load: n_text_ctx    = 448
+whisper_model_load: n_text_state  = 512
+whisper_model_load: n_text_head   = 8
+whisper_model_load: n_text_layer  = 6
+whisper_model_load: n_mels        = 80
+whisper_model_load: ftype         = 1
+whisper_model_load: qntvr         = 0
+whisper_model_load: type          = 2 (base)
+whisper_model_load: adding 1608 extra tokens
+whisper_model_load: n_langs       = 99
+whisper_model_load:        Metal total size =   147.37 MB
+whisper_model_load: model size    =  147.37 MB
+whisper_backend_init_gpu: device 0: Metal (type: 1)
+whisper_backend_init_gpu: found GPU device 0: Metal (type: 1, cnt: 0)
+whisper_backend_init_gpu: using Metal backend
+ggml_metal_init: allocating
+ggml_metal_init: found device: Apple M1 Pro
+ggml_metal_init: picking default device: Apple M1 Pro
+ggml_metal_init: use fusion         = true
+ggml_metal_init: use concurrency    = true
+ggml_metal_init: use graph optimize = true
+whisper_backend_init: using BLAS backend
+whisper_init_state: kv self size  =    6.29 MB
+whisper_init_state: kv cross size =   18.87 MB
+whisper_init_state: kv pad  size  =    3.15 MB
+whisper_init_state: compute buffer (conv)   =   17.24 MB
+whisper_init_state: compute buffer (encode) =   26.31 MB
+whisper_init_state: compute buffer (cross)  =   10.81 MB
+whisper_init_state: compute buffer (decode) =   97.29 MB
+
+system_info: n_threads = 4 / 10 | WHISPER : COREML = 0 | OPENVINO = 0 | Metal : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+main: processing 'test_assets/cn_1min.wav' (960512 samples, 60.0 sec), 4 threads, 1 processors, 5 beams + best of 5, lang = zh, task = transcribe, timestamps = 1 ...
+
+
+[00:00:00.000 --> 00:00:02.520]  欢迎来到名为的AI波克
+[00:00:02.520 --> 00:00:06.960]  今天我们要来为你深入拆解一下红山资本
+[00:00:06.960 --> 00:00:09.160]  对 就是那个Square Capital
+[00:00:09.160 --> 00:00:11.280]  他们对于人工智慧
+[00:00:11.280 --> 00:00:14.640]  也就是AI最新的一些趋势观察
+[00:00:14.640 --> 00:00:19.840]  他们的合伙人最近在一场活动上分享了不少东西
+[00:00:19.840 --> 00:00:23.240]  像是市场有多大 发展有多快
+[00:00:23.240 --> 00:00:24.640]  未来可能往哪走
+[00:00:24.640 --> 00:00:27.040]  对 这些都是大家很关心的议题
+[00:00:27.040 --> 00:00:30.200]  没错 所以我们今天的任务很简单
+[00:00:30.200 --> 00:00:35.600]  就是帮你把这次分享里面最精华最重要的观点
+[00:00:35.600 --> 00:00:37.400]  把它脆取出来
+[00:00:37.400 --> 00:00:39.320]  那你能够很快的理解
+[00:00:39.320 --> 00:00:41.880]  AI到底为什么这么关键
+[00:00:41.880 --> 00:00:44.280]  进展速度为什么这么吓人
+[00:00:44.280 --> 00:00:48.000]  还有真正的价值可能会在哪里出现
+[00:00:48.000 --> 00:00:48.920]  了解
+[00:00:48.920 --> 00:00:52.560]  他们一开始就丢出一个蛮惊人的对比
+[00:00:52.560 --> 00:00:53.880]  是什么
+[00:00:53.880 --> 00:00:57.160]  他们说AI服务的这个市场起点
+[00:00:57.160 --> 00:01:00.320]  可能比当年那个云端转型刚开手
+output_txt: saving output to 'test_assets/cn_1min.wav.txt'
+
+whisper_print_timings:     load time =   101.64 ms
+whisper_print_timings:     fallbacks =   0 p /   0 h
+whisper_print_timings:      mel time =    25.44 ms
+whisper_print_timings:   sample time =   375.42 ms /  1399 runs (     0.27 ms per run)
+whisper_print_timings:   encode time =   252.91 ms /     3 runs (    84.30 ms per run)
+whisper_print_timings:   decode time =     0.00 ms /     1 runs (     0.00 ms per run)
+whisper_print_timings:   batchd time =  1046.73 ms /  1387 runs (     0.75 ms per run)
+whisper_print_timings:   prompt time =    25.58 ms /   358 runs (     0.07 ms per run)
+whisper_print_timings:    total time =  1893.96 ms
+ggml_metal_free: deallocating

@@ -1,0 +1,474 @@
+sense_voice_small_init_from_file_with_params_no_state: loading model from 'models/sense-voice-small-q4_k.gguf'
+sense_voice_init_with_params_no_state: use gpu    = 1
+sense_voice_init_with_params_no_state: flash attn = 0
+sense_voice_init_with_params_no_state: gpu_device = 0
+sense_voice_init_with_params_no_state: devices    = 3
+sense_voice_init_with_params_no_state: backends   = 3
+sense_voice_model_load: version:      3
+sense_voice_model_load: alignment:   32
+sense_voice_model_load: data offset: 423680
+sense_voice_model_load: loading model
+sense_voice_model_load: n_vocab = 25055
+sense_voice_model_load: n_encoder_hidden_state = 512
+sense_voice_model_load: n_encoder_linear_units = 2048
+sense_voice_model_load: n_encoder_attention_heads  = 4
+sense_voice_model_load: n_encoder_layers = 50
+sense_voice_model_load: n_mels  = 80
+sense_voice_model_load: ftype  = 12
+sense_voice_model_load: vocab[25055] loaded
+sense_voice_default_buffer_type: using device Metal (Apple M1 Pro)
+sense_voice_model_load: Metal total size =   181.86 MB
+sense_voice_model_load: n_tensors: 1212
+sense_voice_model_load: load SenseVoiceSmall takes 0.128000 second 
+sense_voice_backend_init_gpu: using Metal backend
+ggml_metal_init: allocating
+ggml_metal_init: found device: Apple M1 Pro
+ggml_metal_init: picking default device: Apple M1 Pro
+ggml_metal_load_library: using embedded metal library
+ggml_metal_init: GPU name:   Apple M1 Pro
+ggml_metal_init: GPU family: MTLGPUFamilyApple7  (1007)
+ggml_metal_init: GPU family: MTLGPUFamilyCommon3 (3003)
+ggml_metal_init: GPU family: MTLGPUFamilyMetal4  (5002)
+ggml_metal_init: simdgroup reduction   = true
+ggml_metal_init: simdgroup matrix mul. = true
+ggml_metal_init: has residency sets    = true
+ggml_metal_init: has bfloat            = true
+ggml_metal_init: use bfloat            = false
+ggml_metal_init: hasUnifiedMemory      = true
+ggml_metal_init: recommendedMaxWorkingSetSize  = 26800.60 MB
+ggml_metal_init: loaded kernel_add                                    0x10101c300 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_add_row                                0x10101ce40 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_sub                                    0x10101d480 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_sub_row                                0x10101d8c0 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_mul                                    0x10101dd00 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_mul_row                                0x10101e340 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_div                                    0x10101e640 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_div_row                                0xaea228000 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_repeat_f32                             0xaea228300 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_repeat_f16                             0xaea228600 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_repeat_i32                             0xaea228900 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_repeat_i16                             0xaea228c00 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_scale                                  0xaea228f00 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_scale_4                                0xaea229200 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_clamp                                  0xaea229500 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_tanh                                   0xaea229800 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_relu                                   0xaea229b00 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_sigmoid                                0xaea229e00 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_gelu                                   0xaea22a100 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_gelu_4                                 0xaea22a400 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_gelu_erf                               0xaea22a700 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_gelu_erf_4                             0xaea22aa00 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_gelu_quick                             0xaea22ad00 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_gelu_quick_4                           0xaea22b000 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_silu                                   0xaea22b300 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_silu_4                                 0xaea22b600 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_elu                                    0xaea22b900 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_soft_max_f16                           0xaea22bc00 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_soft_max_f16_4                         0xaeadc8000 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_soft_max_f32                           0xaeadc8300 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_soft_max_f32_4                         0xaeadc8600 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_diag_mask_inf                          0xaeadc8900 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_diag_mask_inf_8                        0xaeadc8c00 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_get_rows_f32                           0xaeadc8f00 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_get_rows_f16                           0xaeadc9200 | th_max = 1024 | th_width =   32
+ggml_metal_init: skipping kernel_get_rows_bf16                     (not supported)
+ggml_metal_init: loaded kernel_get_rows_q4_0                          0xaeadc9500 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_get_rows_q4_1                          0xaeadc9800 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_get_rows_q5_0                          0xaeadc9b00 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_get_rows_q5_1                          0xaeadc9e00 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_get_rows_q8_0                          0xaeadca100 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_get_rows_q2_K                          0xaeadca400 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_get_rows_q3_K                          0xaeadca700 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_get_rows_q4_K                          0xaeadcaa00 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_get_rows_q5_K                          0xaeadcad00 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_get_rows_q6_K                          0xaeadcb000 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_get_rows_iq2_xxs                       0xaeadcb300 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_get_rows_iq2_xs                        0xaeadcb600 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_get_rows_iq3_xxs                       0xaeadcb900 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_get_rows_iq3_s                         0xaeadcbc00 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_get_rows_iq2_s                         0xaeadf0000 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_get_rows_iq1_s                         0xaeadf0300 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_get_rows_iq1_m                         0xaeadf0600 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_get_rows_iq4_nl                        0xaeadf0900 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_get_rows_iq4_xs                        0xaeadf0c00 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_get_rows_i32                           0xaeadf0f00 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_rms_norm                               0xaeadf1200 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_l2_norm                                0xaeadf1500 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_group_norm                             0xaeadf1800 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_norm                                   0xaeadf1b00 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_ssm_conv_f32                           0xaeadf1e00 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_ssm_scan_f32                           0xaeadf2100 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_rwkv_wkv6_f32                          0xaeadf2400 | th_max =  384 | th_width =   32
+ggml_metal_init: loaded kernel_rwkv_wkv7_f32                          0xaeadf2700 | th_max =  448 | th_width =   32
+ggml_metal_init: loaded kernel_mul_mv_f32_f32                         0xaeadf2a00 | th_max = 1024 | th_width =   32
+ggml_metal_init: skipping kernel_mul_mv_bf16_f32                   (not supported)
+ggml_metal_init: skipping kernel_mul_mv_bf16_f32_1row              (not supported)
+ggml_metal_init: skipping kernel_mul_mv_bf16_f32_l4                (not supported)
+ggml_metal_init: skipping kernel_mul_mv_bf16_bf16                  (not supported)
+ggml_metal_init: loaded kernel_mul_mv_f16_f32                         0xaeadf2d00 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_mul_mv_f16_f32_1row                    0xaeadf3000 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_mul_mv_f16_f32_l4                      0xaeadf3300 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_mul_mv_f16_f16                         0xaeadf3600 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_mul_mv_q4_0_f32                        0xaeadf3900 | th_max =  640 | th_width =   32
+ggml_metal_init: loaded kernel_mul_mv_q4_1_f32                        0xaeadf3c00 | th_max =  832 | th_width =   32
+ggml_metal_init: loaded kernel_mul_mv_q5_0_f32                        0xaeae04000 | th_max =  640 | th_width =   32
+ggml_metal_init: loaded kernel_mul_mv_q5_1_f32                        0xaeae04300 | th_max =  576 | th_width =   32
+ggml_metal_init: loaded kernel_mul_mv_q8_0_f32                        0xaeae04600 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_mul_mv_ext_f16_f32_r1_2                0xaeae04900 | th_max =  896 | th_width =   32
+ggml_metal_init: loaded kernel_mul_mv_ext_f16_f32_r1_3                0xaeae04c00 | th_max =  832 | th_width =   32
+ggml_metal_init: loaded kernel_mul_mv_ext_f16_f32_r1_4                0xaeae04f00 | th_max =  832 | th_width =   32
+ggml_metal_init: loaded kernel_mul_mv_ext_f16_f32_r1_5                0xaeae05200 | th_max =  768 | th_width =   32
+ggml_metal_init: loaded kernel_mul_mv_ext_q4_0_f32_r1_2               0xaeae05500 | th_max =  832 | th_width =   32
+ggml_metal_init: loaded kernel_mul_mv_ext_q4_0_f32_r1_3               0xaeae05800 | th_max =  704 | th_width =   32
+ggml_metal_init: loaded kernel_mul_mv_ext_q4_0_f32_r1_4               0xaeae05b00 | th_max =  640 | th_width =   32
+ggml_metal_init: loaded kernel_mul_mv_ext_q4_0_f32_r1_5               0xaeae05e00 | th_max =  640 | th_width =   32
+ggml_metal_init: loaded kernel_mul_mv_ext_q4_1_f32_r1_2               0xaeae06100 | th_max =  832 | th_width =   32
+ggml_metal_init: loaded kernel_mul_mv_ext_q4_1_f32_r1_3               0xaeae06400 | th_max =  704 | th_width =   32
+ggml_metal_init: loaded kernel_mul_mv_ext_q4_1_f32_r1_4               0xaeae06700 | th_max =  640 | th_width =   32
+ggml_metal_init: loaded kernel_mul_mv_ext_q4_1_f32_r1_5               0xaeae06a00 | th_max =  640 | th_width =   32
+ggml_metal_init: loaded kernel_mul_mv_ext_q5_0_f32_r1_2               0xaeae06d00 | th_max =  704 | th_width =   32
+ggml_metal_init: loaded kernel_mul_mv_ext_q5_0_f32_r1_3               0xaeae07000 | th_max =  704 | th_width =   32
+ggml_metal_init: loaded kernel_mul_mv_ext_q5_0_f32_r1_4               0xaeae07300 | th_max =  576 | th_width =   32
+ggml_metal_init: loaded kernel_mul_mv_ext_q5_0_f32_r1_5               0xaeae07600 | th_max =  640 | th_width =   32
+ggml_metal_init: loaded kernel_mul_mv_ext_q5_1_f32_r1_2               0xaeae07900 | th_max =  640 | th_width =   32
+ggml_metal_init: loaded kernel_mul_mv_ext_q5_1_f32_r1_3               0xaeae07c00 | th_max =  704 | th_width =   32
+ggml_metal_init: loaded kernel_mul_mv_ext_q5_1_f32_r1_4               0xaeae1c000 | th_max =  576 | th_width =   32
+ggml_metal_init: loaded kernel_mul_mv_ext_q5_1_f32_r1_5               0xaeae1c300 | th_max =  640 | th_width =   32
+ggml_metal_init: loaded kernel_mul_mv_ext_q8_0_f32_r1_2               0xaeae1c600 | th_max =  832 | th_width =   32
+ggml_metal_init: loaded kernel_mul_mv_ext_q8_0_f32_r1_3               0xaeae1c900 | th_max =  704 | th_width =   32
+ggml_metal_init: loaded kernel_mul_mv_ext_q8_0_f32_r1_4               0xaeae1cc00 | th_max =  640 | th_width =   32
+ggml_metal_init: loaded kernel_mul_mv_ext_q8_0_f32_r1_5               0xaeae1cf00 | th_max =  640 | th_width =   32
+ggml_metal_init: loaded kernel_mul_mv_ext_q4_K_f32_r1_2               0xaeae1d200 | th_max =  832 | th_width =   32
+ggml_metal_init: loaded kernel_mul_mv_ext_q4_K_f32_r1_3               0xaeae1d500 | th_max =  704 | th_width =   32
+ggml_metal_init: loaded kernel_mul_mv_ext_q4_K_f32_r1_4               0xaeae1d800 | th_max =  640 | th_width =   32
+ggml_metal_init: loaded kernel_mul_mv_ext_q4_K_f32_r1_5               0xaeae1db00 | th_max =  640 | th_width =   32
+ggml_metal_init: loaded kernel_mul_mv_ext_q5_K_f32_r1_2               0xaeae1de00 | th_max =  704 | th_width =   32
+ggml_metal_init: loaded kernel_mul_mv_ext_q5_K_f32_r1_3               0xaeae1e100 | th_max =  704 | th_width =   32
+ggml_metal_init: loaded kernel_mul_mv_ext_q5_K_f32_r1_4               0xaeae1e400 | th_max =  640 | th_width =   32
+ggml_metal_init: loaded kernel_mul_mv_ext_q5_K_f32_r1_5               0xaeae1e700 | th_max =  640 | th_width =   32
+ggml_metal_init: loaded kernel_mul_mv_ext_q6_K_f32_r1_2               0xaeae1ea00 | th_max =  832 | th_width =   32
+ggml_metal_init: loaded kernel_mul_mv_ext_q6_K_f32_r1_3               0xaeae1ed00 | th_max =  704 | th_width =   32
+ggml_metal_init: loaded kernel_mul_mv_ext_q6_K_f32_r1_4               0xaeae1f000 | th_max =  704 | th_width =   32
+ggml_metal_init: loaded kernel_mul_mv_ext_q6_K_f32_r1_5               0xaeae1f300 | th_max =  640 | th_width =   32
+ggml_metal_init: loaded kernel_mul_mv_ext_iq4_nl_f32_r1_2             0xaeae1f600 | th_max =  832 | th_width =   32
+ggml_metal_init: loaded kernel_mul_mv_ext_iq4_nl_f32_r1_3             0xaeae1f900 | th_max =  704 | th_width =   32
+ggml_metal_init: loaded kernel_mul_mv_ext_iq4_nl_f32_r1_4             0xaeae1fc00 | th_max =  640 | th_width =   32
+ggml_metal_init: loaded kernel_mul_mv_ext_iq4_nl_f32_r1_5             0xaea244000 | th_max =  640 | th_width =   32
+ggml_metal_init: loaded kernel_mul_mv_q2_K_f32                        0xaea244300 | th_max =  640 | th_width =   32
+ggml_metal_init: loaded kernel_mul_mv_q3_K_f32                        0xaea244600 | th_max =  576 | th_width =   32
+ggml_metal_init: loaded kernel_mul_mv_q4_K_f32                        0xaea244900 | th_max =  576 | th_width =   32
+ggml_metal_init: loaded kernel_mul_mv_q5_K_f32                        0xaea244c00 | th_max =  576 | th_width =   32
+ggml_metal_init: loaded kernel_mul_mv_q6_K_f32                        0xaea244f00 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_mul_mv_iq2_xxs_f32                     0xaea245200 | th_max =  832 | th_width =   32
+ggml_metal_init: loaded kernel_mul_mv_iq2_xs_f32                      0xaea245500 | th_max =  704 | th_width =   32
+ggml_metal_init: loaded kernel_mul_mv_iq3_xxs_f32                     0xaea245800 | th_max =  768 | th_width =   32
+ggml_metal_init: loaded kernel_mul_mv_iq3_s_f32                       0xaea245b00 | th_max =  640 | th_width =   32
+ggml_metal_init: loaded kernel_mul_mv_iq2_s_f32                       0xaea245e00 | th_max =  704 | th_width =   32
+ggml_metal_init: loaded kernel_mul_mv_iq1_s_f32                       0xaea246100 | th_max =  448 | th_width =   32
+ggml_metal_init: loaded kernel_mul_mv_iq1_m_f32                       0xaea246400 | th_max =  576 | th_width =   32
+ggml_metal_init: loaded kernel_mul_mv_iq4_nl_f32                      0xaea246700 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_mul_mv_iq4_xs_f32                      0xaea246a00 | th_max =  896 | th_width =   32
+ggml_metal_init: loaded kernel_mul_mv_id_f32_f32                      0xaea246d00 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_mul_mv_id_f16_f32                      0xaea247000 | th_max = 1024 | th_width =   32
+ggml_metal_init: skipping kernel_mul_mv_id_bf16_f32                (not supported)
+ggml_metal_init: loaded kernel_mul_mv_id_q4_0_f32                     0xaea247300 | th_max =  832 | th_width =   32
+ggml_metal_init: loaded kernel_mul_mv_id_q4_1_f32                     0xaea247600 | th_max =  832 | th_width =   32
+ggml_metal_init: loaded kernel_mul_mv_id_q5_0_f32                     0xaea247900 | th_max =  576 | th_width =   32
+ggml_metal_init: loaded kernel_mul_mv_id_q5_1_f32                     0xaea247c00 | th_max =  576 | th_width =   32
+ggml_metal_init: loaded kernel_mul_mv_id_q8_0_f32                     0xaea25c000 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_mul_mv_id_q2_K_f32                     0xaea25c300 | th_max =  576 | th_width =   32
+ggml_metal_init: loaded kernel_mul_mv_id_q3_K_f32                     0xaea25c600 | th_max =  576 | th_width =   32
+ggml_metal_init: loaded kernel_mul_mv_id_q4_K_f32                     0xaea25c900 | th_max =  576 | th_width =   32
+ggml_metal_init: loaded kernel_mul_mv_id_q5_K_f32                     0xaea25cc00 | th_max =  576 | th_width =   32
+ggml_metal_init: loaded kernel_mul_mv_id_q6_K_f32                     0xaea25cf00 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_mul_mv_id_iq2_xxs_f32                  0xaea25d200 | th_max =  832 | th_width =   32
+ggml_metal_init: loaded kernel_mul_mv_id_iq2_xs_f32                   0xaea25d500 | th_max =  640 | th_width =   32
+ggml_metal_init: loaded kernel_mul_mv_id_iq3_xxs_f32                  0xaea25d800 | th_max =  704 | th_width =   32
+ggml_metal_init: loaded kernel_mul_mv_id_iq3_s_f32                    0xaea25db00 | th_max =  640 | th_width =   32
+ggml_metal_init: loaded kernel_mul_mv_id_iq2_s_f32                    0xaea25de00 | th_max =  640 | th_width =   32
+ggml_metal_init: loaded kernel_mul_mv_id_iq1_s_f32                    0xaea25e100 | th_max =  448 | th_width =   32
+ggml_metal_init: loaded kernel_mul_mv_id_iq1_m_f32                    0xaea25e400 | th_max =  576 | th_width =   32
+ggml_metal_init: loaded kernel_mul_mv_id_iq4_nl_f32                   0xaea25e700 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_mul_mv_id_iq4_xs_f32                   0xaea25ea00 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_mul_mm_f32_f32                         0xaea25ed00 | th_max =  832 | th_width =   32
+ggml_metal_init: loaded kernel_mul_mm_f16_f32                         0xaea25f000 | th_max =  832 | th_width =   32
+ggml_metal_init: skipping kernel_mul_mm_bf16_f32                   (not supported)
+ggml_metal_init: loaded kernel_mul_mm_q4_0_f32                        0xaea25f300 | th_max =  768 | th_width =   32
+ggml_metal_init: loaded kernel_mul_mm_q4_1_f32                        0xaea25f600 | th_max =  768 | th_width =   32
+ggml_metal_init: loaded kernel_mul_mm_q5_0_f32                        0xaea25f900 | th_max =  768 | th_width =   32
+ggml_metal_init: loaded kernel_mul_mm_q5_1_f32                        0xaea25fc00 | th_max =  768 | th_width =   32
+ggml_metal_init: loaded kernel_mul_mm_q8_0_f32                        0xaea280000 | th_max =  832 | th_width =   32
+ggml_metal_init: loaded kernel_mul_mm_q2_K_f32                        0xaea280300 | th_max =  832 | th_width =   32
+ggml_metal_init: loaded kernel_mul_mm_q3_K_f32                        0xaea280600 | th_max =  832 | th_width =   32
+ggml_metal_init: loaded kernel_mul_mm_q4_K_f32                        0xaea280900 | th_max =  832 | th_width =   32
+ggml_metal_init: loaded kernel_mul_mm_q5_K_f32                        0xaea280c00 | th_max =  768 | th_width =   32
+ggml_metal_init: loaded kernel_mul_mm_q6_K_f32                        0xaea280f00 | th_max =  832 | th_width =   32
+ggml_metal_init: loaded kernel_mul_mm_iq2_xxs_f32                     0xaea281200 | th_max =  768 | th_width =   32
+ggml_metal_init: loaded kernel_mul_mm_iq2_xs_f32                      0xaea281500 | th_max =  832 | th_width =   32
+ggml_metal_init: loaded kernel_mul_mm_iq3_xxs_f32                     0xaea281800 | th_max =  832 | th_width =   32
+ggml_metal_init: loaded kernel_mul_mm_iq3_s_f32                       0xaea281b00 | th_max =  832 | th_width =   32
+ggml_metal_init: loaded kernel_mul_mm_iq2_s_f32                       0xaea281e00 | th_max =  832 | th_width =   32
+ggml_metal_init: loaded kernel_mul_mm_iq1_s_f32                       0xaea282100 | th_max =  832 | th_width =   32
+ggml_metal_init: loaded kernel_mul_mm_iq1_m_f32                       0xaea282400 | th_max =  832 | th_width =   32
+ggml_metal_init: loaded kernel_mul_mm_iq4_nl_f32                      0xaea282700 | th_max =  832 | th_width =   32
+ggml_metal_init: loaded kernel_mul_mm_iq4_xs_f32                      0xaea282a00 | th_max =  832 | th_width =   32
+ggml_metal_init: loaded kernel_mul_mm_id_map0_f16                     0xaea282d00 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_mul_mm_id_map1_f32                     0xaea283000 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_mul_mm_id_f32_f16                      0xaea283300 | th_max =  896 | th_width =   32
+ggml_metal_init: loaded kernel_mul_mm_id_f16_f16                      0xaea283600 | th_max =  896 | th_width =   32
+ggml_metal_init: skipping kernel_mul_mm_id_bf16_f16                (not supported)
+ggml_metal_init: loaded kernel_mul_mm_id_q4_0_f16                     0xaea283900 | th_max =  832 | th_width =   32
+ggml_metal_init: loaded kernel_mul_mm_id_q4_1_f16                     0xaea283c00 | th_max =  832 | th_width =   32
+ggml_metal_init: loaded kernel_mul_mm_id_q5_0_f16                     0xaea298000 | th_max =  832 | th_width =   32
+ggml_metal_init: loaded kernel_mul_mm_id_q5_1_f16                     0xaea298300 | th_max =  832 | th_width =   32
+ggml_metal_init: loaded kernel_mul_mm_id_q8_0_f16                     0xaea298600 | th_max =  896 | th_width =   32
+ggml_metal_init: loaded kernel_mul_mm_id_q2_K_f16                     0xaea298900 | th_max =  896 | th_width =   32
+ggml_metal_init: loaded kernel_mul_mm_id_q3_K_f16                     0xaea298c00 | th_max =  832 | th_width =   32
+ggml_metal_init: loaded kernel_mul_mm_id_q4_K_f16                     0xaea298f00 | th_max =  896 | th_width =   32
+ggml_metal_init: loaded kernel_mul_mm_id_q5_K_f16                     0xaea299200 | th_max =  832 | th_width =   32
+ggml_metal_init: loaded kernel_mul_mm_id_q6_K_f16                     0xaea299500 | th_max =  896 | th_width =   32
+ggml_metal_init: loaded kernel_mul_mm_id_iq2_xxs_f16                  0xaea299800 | th_max =  832 | th_width =   32
+ggml_metal_init: loaded kernel_mul_mm_id_iq2_xs_f16                   0xaea299b00 | th_max =  896 | th_width =   32
+ggml_metal_init: loaded kernel_mul_mm_id_iq3_xxs_f16                  0xaea299e00 | th_max =  896 | th_width =   32
+ggml_metal_init: loaded kernel_mul_mm_id_iq3_s_f16                    0xaea29a100 | th_max =  896 | th_width =   32
+ggml_metal_init: loaded kernel_mul_mm_id_iq2_s_f16                    0xaea29a400 | th_max =  896 | th_width =   32
+ggml_metal_init: loaded kernel_mul_mm_id_iq1_s_f16                    0xaea29a700 | th_max =  896 | th_width =   32
+ggml_metal_init: loaded kernel_mul_mm_id_iq1_m_f16                    0xaea29aa00 | th_max =  896 | th_width =   32
+ggml_metal_init: loaded kernel_mul_mm_id_iq4_nl_f16                   0xaea29ad00 | th_max =  896 | th_width =   32
+ggml_metal_init: loaded kernel_mul_mm_id_iq4_xs_f16                   0xaea29b000 | th_max =  832 | th_width =   32
+ggml_metal_init: loaded kernel_rope_norm_f32                          0xaea29b300 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_rope_norm_f16                          0xaea29b600 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_rope_multi_f32                         0xaea29b900 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_rope_multi_f16                         0xaea29bc00 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_rope_vision_f32                        0xaea2b0000 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_rope_vision_f16                        0xaea2b0300 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_rope_neox_f32                          0xaea2b0600 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_rope_neox_f16                          0xaea2b0900 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_im2col_f16                             0xaea2b0c00 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_im2col_f32                             0xaea2b0f00 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_im2col_ext_f16                         0xaea2b1200 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_im2col_ext_f32                         0xaea2b1500 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_conv_transpose_1d_f32_f32              0xaea2b1800 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_conv_transpose_1d_f16_f32              0xaea2b1b00 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_upscale_f32                            0xaea2b1e00 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_pad_f32                                0xaea2b2100 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_pad_reflect_1d_f32                     0xaea2b2400 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_timestep_embedding_f32                 0xaea2b2700 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_arange_f32                             0xaea2b2a00 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_argsort_f32_i32_asc                    0xaea2b2d00 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_argsort_f32_i32_desc                   0xaea2b3000 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_leaky_relu_f32                         0xaea2b3300 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_flash_attn_ext_f16_h64                 0xaea2b3600 | th_max =  832 | th_width =   32
+ggml_metal_init: loaded kernel_flash_attn_ext_f16_h80                 0xaea2b3900 | th_max =  832 | th_width =   32
+ggml_metal_init: loaded kernel_flash_attn_ext_f16_h96                 0xaea2b3c00 | th_max =  768 | th_width =   32
+ggml_metal_init: loaded kernel_flash_attn_ext_f16_h112                0xaea2cc000 | th_max =  640 | th_width =   32
+ggml_metal_init: loaded kernel_flash_attn_ext_f16_h128                0xaea2cc300 | th_max =  640 | th_width =   32
+ggml_metal_init: loaded kernel_flash_attn_ext_f16_h192                0xaea2cc600 | th_max =  576 | th_width =   32
+ggml_metal_init: loaded kernel_flash_attn_ext_f16_hk192_hv128         0xaea2cc900 | th_max =  576 | th_width =   32
+ggml_metal_init: loaded kernel_flash_attn_ext_f16_h256                0xaea2ccc00 | th_max =  640 | th_width =   32
+ggml_metal_init: loaded kernel_flash_attn_ext_f16_hk576_hv512         0xaea2ccf00 | th_max =  448 | th_width =   32
+ggml_metal_init: skipping kernel_flash_attn_ext_bf16_h64           (not supported)
+ggml_metal_init: skipping kernel_flash_attn_ext_bf16_h80           (not supported)
+ggml_metal_init: skipping kernel_flash_attn_ext_bf16_h96           (not supported)
+ggml_metal_init: skipping kernel_flash_attn_ext_bf16_h112          (not supported)
+ggml_metal_init: skipping kernel_flash_attn_ext_bf16_h128          (not supported)
+ggml_metal_init: skipping kernel_flash_attn_ext_bf16_h192          (not supported)
+ggml_metal_init: skipping kernel_flash_attn_ext_bf16_hk192_hv128   (not supported)
+ggml_metal_init: skipping kernel_flash_attn_ext_bf16_h256          (not supported)
+ggml_metal_init: skipping kernel_flash_attn_ext_bf16_hk576_hv512   (not supported)
+ggml_metal_init: loaded kernel_flash_attn_ext_q4_0_h64                0xaea2cd200 | th_max =  640 | th_width =   32
+ggml_metal_init: loaded kernel_flash_attn_ext_q4_0_h80                0xaea2cd500 | th_max =  832 | th_width =   32
+ggml_metal_init: loaded kernel_flash_attn_ext_q4_0_h96                0xaea2cd800 | th_max =  832 | th_width =   32
+ggml_metal_init: loaded kernel_flash_attn_ext_q4_0_h112               0xaea2cdb00 | th_max =  832 | th_width =   32
+ggml_metal_init: loaded kernel_flash_attn_ext_q4_0_h128               0xaea2cde00 | th_max =  704 | th_width =   32
+ggml_metal_init: loaded kernel_flash_attn_ext_q4_0_h192               0xaea2ce100 | th_max =  704 | th_width =   32
+ggml_metal_init: loaded kernel_flash_attn_ext_q4_0_hk192_hv128        0xaea2ce400 | th_max =  704 | th_width =   32
+ggml_metal_init: loaded kernel_flash_attn_ext_q4_0_h256               0xaea2ce700 | th_max =  704 | th_width =   32
+ggml_metal_init: loaded kernel_flash_attn_ext_q4_0_hk576_hv512        0xaea2cea00 | th_max =  704 | th_width =   32
+ggml_metal_init: loaded kernel_flash_attn_ext_q4_1_h64                0xaea2ced00 | th_max =  640 | th_width =   32
+ggml_metal_init: loaded kernel_flash_attn_ext_q4_1_h80                0xaea2cf000 | th_max =  832 | th_width =   32
+ggml_metal_init: loaded kernel_flash_attn_ext_q4_1_h96                0xaea2cf300 | th_max =  832 | th_width =   32
+ggml_metal_init: loaded kernel_flash_attn_ext_q4_1_h112               0xaea2cf600 | th_max =  832 | th_width =   32
+ggml_metal_init: loaded kernel_flash_attn_ext_q4_1_h128               0xaea2cf900 | th_max =  768 | th_width =   32
+ggml_metal_init: loaded kernel_flash_attn_ext_q4_1_h192               0xaea2cfc00 | th_max =  768 | th_width =   32
+ggml_metal_init: loaded kernel_flash_attn_ext_q4_1_hk192_hv128        0xaea2d8000 | th_max =  768 | th_width =   32
+ggml_metal_init: loaded kernel_flash_attn_ext_q4_1_h256               0xaea2d8300 | th_max =  704 | th_width =   32
+ggml_metal_init: loaded kernel_flash_attn_ext_q4_1_hk576_hv512        0xaea2d8600 | th_max =  704 | th_width =   32
+ggml_metal_init: loaded kernel_flash_attn_ext_q5_0_h64                0xaea2d8900 | th_max =  576 | th_width =   32
+ggml_metal_init: loaded kernel_flash_attn_ext_q5_0_h80                0xaea2d8c00 | th_max =  768 | th_width =   32
+ggml_metal_init: loaded kernel_flash_attn_ext_q5_0_h96                0xaea2d8f00 | th_max =  768 | th_width =   32
+ggml_metal_init: loaded kernel_flash_attn_ext_q5_0_h112               0xaea2d9200 | th_max =  768 | th_width =   32
+ggml_metal_init: loaded kernel_flash_attn_ext_q5_0_h128               0xaea2d9500 | th_max =  640 | th_width =   32
+ggml_metal_init: loaded kernel_flash_attn_ext_q5_0_h192               0xaea2d9800 | th_max =  640 | th_width =   32
+ggml_metal_init: loaded kernel_flash_attn_ext_q5_0_hk192_hv128        0xaea2d9b00 | th_max =  640 | th_width =   32
+ggml_metal_init: loaded kernel_flash_attn_ext_q5_0_h256               0xaea2d9e00 | th_max =  640 | th_width =   32
+ggml_metal_init: loaded kernel_flash_attn_ext_q5_0_hk576_hv512        0xaea2da100 | th_max =  640 | th_width =   32
+ggml_metal_init: loaded kernel_flash_attn_ext_q5_1_h64                0xaea2da400 | th_max =  576 | th_width =   32
+ggml_metal_init: loaded kernel_flash_attn_ext_q5_1_h80                0xaea2da700 | th_max =  768 | th_width =   32
+ggml_metal_init: loaded kernel_flash_attn_ext_q5_1_h96                0xaea2daa00 | th_max =  768 | th_width =   32
+ggml_metal_init: loaded kernel_flash_attn_ext_q5_1_h112               0xaea2dad00 | th_max =  768 | th_width =   32
+ggml_metal_init: loaded kernel_flash_attn_ext_q5_1_h128               0xaea2db000 | th_max =  640 | th_width =   32
+ggml_metal_init: loaded kernel_flash_attn_ext_q5_1_h192               0xaea2db300 | th_max =  640 | th_width =   32
+ggml_metal_init: loaded kernel_flash_attn_ext_q5_1_hk192_hv128        0xaea2db600 | th_max =  640 | th_width =   32
+ggml_metal_init: loaded kernel_flash_attn_ext_q5_1_h256               0xaea2db900 | th_max =  640 | th_width =   32
+ggml_metal_init: loaded kernel_flash_attn_ext_q5_1_hk576_hv512        0xaea2dbc00 | th_max =  640 | th_width =   32
+ggml_metal_init: loaded kernel_flash_attn_ext_q8_0_h64                0xaea2e8000 | th_max =  640 | th_width =   32
+ggml_metal_init: loaded kernel_flash_attn_ext_q8_0_h80                0xaea2e8300 | th_max =  832 | th_width =   32
+ggml_metal_init: loaded kernel_flash_attn_ext_q8_0_h96                0xaea2e8600 | th_max =  832 | th_width =   32
+ggml_metal_init: loaded kernel_flash_attn_ext_q8_0_h112               0xaea2e8900 | th_max =  832 | th_width =   32
+ggml_metal_init: loaded kernel_flash_attn_ext_q8_0_h128               0xaea2e8c00 | th_max =  768 | th_width =   32
+ggml_metal_init: loaded kernel_flash_attn_ext_q8_0_h192               0xaea2e8f00 | th_max =  768 | th_width =   32
+ggml_metal_init: loaded kernel_flash_attn_ext_q8_0_hk192_hv128        0xaea2e9200 | th_max =  768 | th_width =   32
+ggml_metal_init: loaded kernel_flash_attn_ext_q8_0_h256               0xaea2e9500 | th_max =  768 | th_width =   32
+ggml_metal_init: loaded kernel_flash_attn_ext_q8_0_hk576_hv512        0xaea2e9800 | th_max =  768 | th_width =   32
+ggml_metal_init: loaded kernel_flash_attn_ext_vec_f16_h64             0xaea2e9b00 | th_max =  896 | th_width =   32
+ggml_metal_init: skipping kernel_flash_attn_ext_vec_bf16_h64       (not supported)
+ggml_metal_init: loaded kernel_flash_attn_ext_vec_q4_0_h64            0xaea2e9e00 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_flash_attn_ext_vec_q4_1_h64            0xaea2ea100 | th_max =  896 | th_width =   32
+ggml_metal_init: loaded kernel_flash_attn_ext_vec_q5_0_h64            0xaea2ea400 | th_max =  704 | th_width =   32
+ggml_metal_init: loaded kernel_flash_attn_ext_vec_q5_1_h64            0xaea2ea700 | th_max =  704 | th_width =   32
+ggml_metal_init: loaded kernel_flash_attn_ext_vec_q8_0_h64            0xaea2eaa00 | th_max =  896 | th_width =   32
+ggml_metal_init: loaded kernel_flash_attn_ext_vec_f16_h96             0xaea2ead00 | th_max = 1024 | th_width =   32
+ggml_metal_init: skipping kernel_flash_attn_ext_vec_bf16_h96       (not supported)
+ggml_metal_init: loaded kernel_flash_attn_ext_vec_q4_0_h96            0xaea2eb000 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_flash_attn_ext_vec_q4_1_h96            0xaea2eb300 | th_max =  896 | th_width =   32
+ggml_metal_init: loaded kernel_flash_attn_ext_vec_q5_0_h96            0xaea2eb600 | th_max =  832 | th_width =   32
+ggml_metal_init: loaded kernel_flash_attn_ext_vec_q5_1_h96            0xaea2eb900 | th_max =  832 | th_width =   32
+ggml_metal_init: loaded kernel_flash_attn_ext_vec_q8_0_h96            0xaea2ebc00 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_flash_attn_ext_vec_f16_h128            0xaea2f8000 | th_max =  896 | th_width =   32
+ggml_metal_init: skipping kernel_flash_attn_ext_vec_bf16_h128      (not supported)
+ggml_metal_init: loaded kernel_flash_attn_ext_vec_q4_0_h128           0xaea2f8300 | th_max =  896 | th_width =   32
+ggml_metal_init: loaded kernel_flash_attn_ext_vec_q4_1_h128           0xaea2f8600 | th_max =  832 | th_width =   32
+ggml_metal_init: loaded kernel_flash_attn_ext_vec_q5_0_h128           0xaea2f8900 | th_max =  768 | th_width =   32
+ggml_metal_init: loaded kernel_flash_attn_ext_vec_q5_1_h128           0xaea2f8c00 | th_max =  768 | th_width =   32
+ggml_metal_init: loaded kernel_flash_attn_ext_vec_q8_0_h128           0xaea2f8f00 | th_max =  896 | th_width =   32
+ggml_metal_init: loaded kernel_flash_attn_ext_vec_f16_h192            0xaea2f9200 | th_max =  640 | th_width =   32
+ggml_metal_init: skipping kernel_flash_attn_ext_vec_bf16_h192      (not supported)
+ggml_metal_init: loaded kernel_flash_attn_ext_vec_q4_0_h192           0xaea2f9500 | th_max =  768 | th_width =   32
+ggml_metal_init: loaded kernel_flash_attn_ext_vec_q4_1_h192           0xaea2f9800 | th_max =  768 | th_width =   32
+ggml_metal_init: loaded kernel_flash_attn_ext_vec_q5_0_h192           0xaea2f9b00 | th_max =  640 | th_width =   32
+ggml_metal_init: loaded kernel_flash_attn_ext_vec_q5_1_h192           0xaea2f9e00 | th_max =  576 | th_width =   32
+ggml_metal_init: loaded kernel_flash_attn_ext_vec_q8_0_h192           0xaea2fa100 | th_max =  768 | th_width =   32
+ggml_metal_init: loaded kernel_flash_attn_ext_vec_f16_hk192_hv128      0xaea2fa400 | th_max =  768 | th_width =   32
+ggml_metal_init: skipping kernel_flash_attn_ext_vec_bf16_hk192_hv128 (not supported)
+ggml_metal_init: loaded kernel_flash_attn_ext_vec_q4_0_hk192_hv128      0xaea2fa700 | th_max =  832 | th_width =   32
+ggml_metal_init: loaded kernel_flash_attn_ext_vec_q4_1_hk192_hv128      0xaea2faa00 | th_max =  832 | th_width =   32
+ggml_metal_init: loaded kernel_flash_attn_ext_vec_q5_0_hk192_hv128      0xaea2fad00 | th_max =  768 | th_width =   32
+ggml_metal_init: loaded kernel_flash_attn_ext_vec_q5_1_hk192_hv128      0xaea2fb000 | th_max =  704 | th_width =   32
+ggml_metal_init: loaded kernel_flash_attn_ext_vec_q8_0_hk192_hv128      0xaea2fb300 | th_max =  832 | th_width =   32
+ggml_metal_init: loaded kernel_flash_attn_ext_vec_f16_h256            0xaea2fb600 | th_max =  576 | th_width =   32
+ggml_metal_init: skipping kernel_flash_attn_ext_vec_bf16_h256      (not supported)
+ggml_metal_init: loaded kernel_flash_attn_ext_vec_q4_0_h256           0xaea2fb900 | th_max =  640 | th_width =   32
+ggml_metal_init: loaded kernel_flash_attn_ext_vec_q4_1_h256           0xaea2fbc00 | th_max =  576 | th_width =   32
+ggml_metal_init: loaded kernel_flash_attn_ext_vec_q5_0_h256           0xaea300000 | th_max =  512 | th_width =   32
+ggml_metal_init: loaded kernel_flash_attn_ext_vec_q5_1_h256           0xaea300300 | th_max =  512 | th_width =   32
+ggml_metal_init: loaded kernel_flash_attn_ext_vec_q8_0_h256           0xaea300600 | th_max =  576 | th_width =   32
+ggml_metal_init: loaded kernel_flash_attn_ext_vec_f16_hk576_hv512      0xaea300900 | th_max =  576 | th_width =   32
+ggml_metal_init: skipping kernel_flash_attn_ext_vec_bf16_hk576_hv512 (not supported)
+ggml_metal_init: loaded kernel_flash_attn_ext_vec_q4_0_hk576_hv512      0xaea300c00 | th_max =  576 | th_width =   32
+ggml_metal_init: loaded kernel_flash_attn_ext_vec_q4_1_hk576_hv512      0xaea300f00 | th_max =  576 | th_width =   32
+ggml_metal_init: loaded kernel_flash_attn_ext_vec_q5_0_hk576_hv512      0xaea301200 | th_max =  512 | th_width =   32
+ggml_metal_init: loaded kernel_flash_attn_ext_vec_q5_1_hk576_hv512      0xaea301500 | th_max =  512 | th_width =   32
+ggml_metal_init: loaded kernel_flash_attn_ext_vec_q8_0_hk576_hv512      0xaea301800 | th_max =  576 | th_width =   32
+ggml_metal_init: loaded kernel_set_f32                                0xaea301b00 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_set_i32                                0xaea301e00 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_cpy_f32_f32                            0xaea302100 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_cpy_f32_f16                            0xaea302400 | th_max = 1024 | th_width =   32
+ggml_metal_init: skipping kernel_cpy_f32_bf16                      (not supported)
+ggml_metal_init: loaded kernel_cpy_f16_f32                            0xaea302700 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_cpy_f16_f16                            0xaea302a00 | th_max = 1024 | th_width =   32
+ggml_metal_init: skipping kernel_cpy_bf16_f32                      (not supported)
+ggml_metal_init: skipping kernel_cpy_bf16_bf16                     (not supported)
+ggml_metal_init: loaded kernel_cpy_f32_q8_0                           0xaea302d00 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_cpy_f32_q4_0                           0xaea303000 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_cpy_f32_q4_1                           0xaea303300 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_cpy_f32_q5_0                           0xaea303600 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_cpy_f32_q5_1                           0xaea303900 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_cpy_f32_iq4_nl                         0xaea303c00 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_cpy_q4_0_f32                           0xaeae50000 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_cpy_q4_0_f16                           0xaeae50300 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_cpy_q4_1_f32                           0xaeae50600 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_cpy_q4_1_f16                           0xaeae50900 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_cpy_q5_0_f32                           0xaeae50c00 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_cpy_q5_0_f16                           0xaeae50f00 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_cpy_q5_1_f32                           0xaeae51200 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_cpy_q5_1_f16                           0xaeae51500 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_cpy_q8_0_f32                           0xaeae51800 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_cpy_q8_0_f16                           0xaeae51b00 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_concat                                 0xaeae51e00 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_sqr                                    0xaeae52100 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_sqrt                                   0xaeae52400 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_sin                                    0xaeae52700 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_cos                                    0xaeae52a00 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_neg                                    0xaeae52d00 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_sum_rows                               0xaeae53000 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_mean                                   0xaeae53300 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_argmax                                 0xaeae53600 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_pool_2d_avg_f32                        0xaeae53900 | th_max = 1024 | th_width =   32
+ggml_metal_init: loaded kernel_pool_2d_max_f32                        0xaeae53c00 | th_max = 1024 | th_width =   32
+sense_voice_backend_init: using BLAS backend
+sense_voice_backend_init: using CPU backend
+sense_voice_init_state: kv pad  size  =    3.67 MB
+sense_voice_init_state: compute buffer (encoder)   =    3.09 MB
+sense_voice_init_state: compute buffer (encoder)   =   14.14 MB
+sense_voice_init_state: compute buffer (decoder)   =    7.99 MB
+
+system_info: n_threads = 4 / 10 | AVX = 0 | AVX2 = 0 | AVX512 = 0 | FMA = 0 | NEON = 1 | ARM_FMA = 1 | F16C = 0 | FP16_VA = 1 | WASM_SIMD = 0 | SSE3 = 0 | SSSE3 = 0 | VSX = 0 | COREML = 0 | OPENVINO = 0
+
+main: processing audio (2880512 samples, 180.03200 sec) , 4 threads, 1 processors, lang = zh...
+
+
+main: decoder audio use 3.012403 s, rtf is 0.016733. 
+
+ggml_metal_free: deallocating
+ggml_metal_mem_pool_free: freeing memory pool, num heaps = 0 (total = 0)
+ggml_metal_mem_pool_free: freeing memory pool, num heaps = 0 (total = 0)
+ggml_metal_mem_pool_free: freeing memory pool, num heaps = 0 (total = 0)
+ggml_metal_mem_pool_free: freeing memory pool, num heaps = 0 (total = 0)
+ggml_metal_mem_pool_free: freeing memory pool, num heaps = 0 (total = 0)
+ggml_metal_mem_pool_free: freeing memory pool, num heaps = 0 (total = 0)
+ggml_metal_mem_pool_free: freeing memory pool, num heaps = 0 (total = 0)
+ggml_metal_mem_pool_free: freeing memory pool, num heaps = 0 (total = 0)
+[0.22-2.34] <|zh|><|NEUTRAL|><|Speech|><|withitn|>欢迎来到明威的AI播客。
+[2.78-6.78] <|zh|><|NEUTRAL|><|BGM|><|withitn|>今天呢我们要来为你深入拆解一下红杉资本。
+[7.26-11.30] <|zh|><|NEUTRAL|><|BGM|><|withitn|>对，就是那个square capital，他们对于人工智慧。
+[11.46-14.56] <|zh|><|NEUTRAL|><|BGM|><|withitn|>也就是AI最新的一些趋势观察。
+[14.94-15.26] <|zh|><|EMO_UNKNOWN|><|Speech|><|withitn|>呜。
+[15.87-24.54] <|zh|><|NEUTRAL|><|BGM|><|withitn|>他们的合伙人啊最近在一场活动上分享了不少东西，像是市场有多大啦，发展有多快，未来可能往哪走？
+[24.83-29.41] <|zh|><|HAPPY|><|BGM|><|withitn|>对，这些都是大家很关心的议题。没错，所以我们今天的任务。
+[29.57-30.91] <|zh|><|NEUTRAL|><|BGM|><|withitn|>很简单，就是。
+[31.14-35.58] <|zh|><|NEUTRAL|><|BGM|><|withitn|>当你把这次分享里面最精华最重要的观点。
+[35.78-37.06] <|zh|><|NEUTRAL|><|BGM|><|withitn|>把它萃取出来。
+[37.54-41.86] <|zh|><|NEUTRAL|><|BGM|><|withitn|>那你能够很快的理解，哎，AI到底为什么这么关键。
+[42.02-43.97] <|zh|><|NEUTRAL|><|BGM|><|withitn|>进展速度为什么这么吓人？
+[44.42-44.86] <|zh|><|NEUTRAL|><|Speech|><|withitn|>还有。
+[45.06-47.71] <|zh|><|NEUTRAL|><|BGM|><|withitn|>那个真正的价值可能会在那里出现。
+[47.94-49.98] <|zh|><|NEUTRAL|><|BGM|><|withitn|>嗯，了解他们一开始。
+[50.18-52.35] <|zh|><|NEUTRAL|><|BGM|><|withitn|>诶，就丢出一个蛮惊人的对比。
+[52.67-56.77] <|zh|><|NEUTRAL|><|BGM|><|withitn|>哦，是什么？他们说AI服务的这个市场起点呢。
+[57.18-60.64] <|zh|><|NEUTRAL|><|BGM|><|withitn|>可能比当年那个云端转型刚开始的时候。
+[60.83-61.12] <|zh|><|DISGUSTED|><|Speech|><|withitn|>嗯。
+[61.34-62.88] <|zh|><|NEUTRAL|><|BGM|><|withitn|>至少大上10倍。
+[63.04-66.37] <|zh|><|SURPRISED|><|BGM|><|withitn|>1倍，哇哦，云端现在已经是个。
+[66.66-71.30] <|zh|><|NEUTRAL|><|BGM|><|withitn|>4000亿美金的市场了耶对啊，而且AI不只看服务哦。
+[71.55-73.44] <|zh|><|NEUTRAL|><|BGM|><|withitn|>他们连软体这块大饼。
+[73.89-75.20] <|zh|><|NEUTRAL|><|BGM|><|withitn|>都觉得会被颠覆。
+[75.84-84.80] <|zh|><|NEUTRAL|><|BGM|><|withitn|>这个格局听起来嗯真的很不一样。没错，这个十倍云端的比喻确实有冲击力，马上就让人感觉到那个规模感。
+[85.02-110.88] <|zh|><|NEUTRAL|><|BGM|><|withitn|>那至于为什么是现在这个时间点爆发，洪山他们其实归纳了几个关键要素都到位了，像是像是运算能力啦、网络基础啦、数据量啦，还有呃可用的人才，这些条件终于都凑齐了。所以AI的到来感觉不只是必然，甚至有点迫在眉睫了。嗯，条件成熟了。对，而且更让人注意的是那个发展速度。
+[111.07-114.40] <|zh|><|NEUTRAL|><|BGM|><|withitn|>快的吓人，这点我也很勇感。洪山认为。
+[114.56-132.48] <|zh|><|NEUTRAL|><|BGM|><|withitn|>这背后是因为资讯传播的，嗯，他们用了个词叫物理定律改变了物理定律。这怎么说？以前呢像salesfor那样的公司，可能要花很多力气去做行销。大家才知道哦，云端是什么有什么好处。但你看现在的chGPT。
+[132.74-133.18] <|zh|><|NEUTRAL|><|Speech|><|withitn|>对对。
+[133.34-135.17] <|zh|><|ANGRY|><|Speech|><|withitn|>几乎是一夜之间嘛。没错。
+[135.74-138.18] <|zh|><|NEUTRAL|><|Speech|><|withitn|>透过社群平台像raitda。
+[138.46-143.10] <|zh|><|NEUTRAL|><|Speech|><|withitn|>以前的twitter啊，还有全球将近56亿的网络用户。
+[143.36-145.44] <|zh|><|NEUTRAL|><|Speech|><|withitn|>资讯刷一下就扩散出去了。
+[145.89-149.34] <|zh|><|NEUTRAL|><|Speech|><|withitn|>那个技术采用的轨道感觉几乎是畅通无阻。
+[149.76-152.64] <|zh|><|NEUTRAL|><|BGM|><|withitn|>这就大大加速了整个进程。了解了解。
+[152.80-154.02] <|zh|><|NEUTRAL|><|Speech|><|withitn|>随是基础打好了。
+[154.34-159.17] <|zh|><|NEUTRAL|><|BGM|><|withitn|>然后资讯高速公路也铺好了，所以车速就飙起来了，就是这个意思。
+[159.46-162.75] <|zh|><|NEUTRAL|><|BGM|><|withitn|>又快又猛。那在这种快速变化的局势下，我想。
+[162.94-166.46] <|zh|><|NEUTRAL|><|BGM|><|withitn|>身为关注这个领域的你，最想知道的可能是。
+[166.88-168.03] <|zh|><|NEUTRAL|><|Speech|><|withitn|>机会到底在哪里呀？
+[168.54-169.79] <|zh|><|NEUTRAL|><|BGM|><|withitn|>价值会怎么产生？
+[170.21-177.70] <|zh|><|NEUTRAL|><|BGM|><|withitn|>红山队这个看法好像很明确，非常笃定。他们认为主要的价值会出现在应用层。
+[177.92-180.03] <|zh|><|NEUTRAL|><|Speech|><|withitn|>应用层对他们回顾过去。

@@ -1,0 +1,2 @@
+/usr/bin/ar qc ../lib/libstreamSDL.a "CMakeFiles/streamSDL.dir/common-sdl.cpp.o"
+/usr/bin/ranlib ../lib/libstreamSDL.a

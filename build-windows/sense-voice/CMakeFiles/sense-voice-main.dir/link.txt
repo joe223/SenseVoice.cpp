@@ -1,0 +1,3 @@
+/opt/homebrew/bin/cmake -E rm -f CMakeFiles/sense-voice-main.dir/objects.a
+/opt/homebrew/bin/x86_64-w64-mingw32-ar qc CMakeFiles/sense-voice-main.dir/objects.a @CMakeFiles/sense-voice-main.dir/objects1.rsp
+/opt/homebrew/bin/x86_64-w64-mingw32-g++  -Wall -pthread -O3 -O3 -DNDEBUG -Wl,--whole-archive CMakeFiles/sense-voice-main.dir/objects.a -Wl,--no-whole-archive -o ../bin/sense-voice-main.exe -Wl,--out-implib,../lib/libsense-voice-main.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles/sense-voice-main.dir/linkLibs.rsp

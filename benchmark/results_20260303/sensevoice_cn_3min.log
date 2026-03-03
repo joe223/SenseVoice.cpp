@@ -1,0 +1,78 @@
+sense_voice_small_init_from_file_with_params_no_state: loading model from 'models/sense-voice-small-q4_k.gguf'
+sense_voice_init_with_params_no_state: use gpu    = 0
+sense_voice_init_with_params_no_state: flash attn = 0
+sense_voice_init_with_params_no_state: gpu_device = 0
+sense_voice_init_with_params_no_state: devices    = 3
+sense_voice_init_with_params_no_state: backends   = 3
+sense_voice_model_load: version:      3
+sense_voice_model_load: alignment:   32
+sense_voice_model_load: data offset: 423680
+sense_voice_model_load: loading model
+sense_voice_model_load: n_vocab = 25055
+sense_voice_model_load: n_encoder_hidden_state = 512
+sense_voice_model_load: n_encoder_linear_units = 2048
+sense_voice_model_load: n_encoder_attention_heads  = 4
+sense_voice_model_load: n_encoder_layers = 50
+sense_voice_model_load: n_mels  = 80
+sense_voice_model_load: ftype  = 12
+sense_voice_model_load: vocab[25055] loaded
+sense_voice_model_load: CPU total size =   181.86 MB
+sense_voice_model_load: n_tensors: 1212
+sense_voice_model_load: load SenseVoiceSmall takes 0.081000 second 
+sense_voice_backend_init: using BLAS backend
+sense_voice_backend_init: using CPU backend
+sense_voice_init_state: kv pad  size  =    3.67 MB
+sense_voice_init_state: compute buffer (encoder)   =    3.09 MB
+sense_voice_init_state: compute buffer (encoder)   =   14.04 MB
+sense_voice_init_state: compute buffer (decoder)   =    7.94 MB
+
+system_info: n_threads = 4 / 10 | AVX = 0 | AVX2 = 0 | AVX512 = 0 | FMA = 0 | NEON = 1 | ARM_FMA = 1 | F16C = 0 | FP16_VA = 1 | WASM_SIMD = 0 | SSE3 = 0 | SSSE3 = 0 | VSX = 0 | COREML = 0 | OPENVINO = 0
+
+main: processing audio (2880512 samples, 180.03200 sec) , 4 threads, 1 processors, lang = zh...
+
+
+main: decoder audio use 7.895272 s, rtf is 0.043855. 
+
+[0.22-2.34] <|zh|><|NEUTRAL|><|Speech|><|withitn|>欢迎来到明威的AI播客。
+[2.78-6.78] <|zh|><|NEUTRAL|><|BGM|><|withitn|>今天呢我们要来为你深入拆解一下红杉资本。
+[7.26-11.30] <|zh|><|NEUTRAL|><|BGM|><|withitn|>对，就是那个square capital，他们对于人工智慧。
+[11.46-14.56] <|zh|><|NEUTRAL|><|BGM|><|withitn|>也就是AI最新的一些趋势观察。
+[14.94-15.26] <|zh|><|EMO_UNKNOWN|><|Speech|><|withitn|>呜。
+[15.87-24.54] <|zh|><|NEUTRAL|><|BGM|><|withitn|>他们的合伙人啊最近在一场活动上分享了不少东西，像是市场有多大啦，发展有多快，未来可能往哪走？
+[24.83-29.41] <|zh|><|HAPPY|><|BGM|><|withitn|>对，这些都是大家很关心的议题。没错，所以我们今天的任务。
+[29.57-30.91] <|zh|><|NEUTRAL|><|BGM|><|withitn|>很简单，就是。
+[31.14-35.58] <|zh|><|NEUTRAL|><|BGM|><|withitn|>当你把这次分享里面最精华最重要的观点。
+[35.78-37.06] <|zh|><|NEUTRAL|><|BGM|><|withitn|>把它萃取出来。
+[37.54-41.86] <|zh|><|NEUTRAL|><|BGM|><|withitn|>那你能够很快的理解，哎，AI到底为什么这么关键。
+[42.02-43.97] <|zh|><|NEUTRAL|><|BGM|><|withitn|>进展速度为什么这么吓人？
+[44.42-44.86] <|zh|><|NEUTRAL|><|Speech|><|withitn|>还有。
+[45.06-47.71] <|zh|><|NEUTRAL|><|BGM|><|withitn|>那个真正的价值可能会在那里出现。
+[47.94-49.98] <|zh|><|NEUTRAL|><|BGM|><|withitn|>嗯，了解他们一开始。
+[50.18-52.35] <|zh|><|NEUTRAL|><|BGM|><|withitn|>诶，就丢出一个蛮惊人的对比。
+[52.67-56.77] <|zh|><|NEUTRAL|><|BGM|><|withitn|>哦，是什么？他们说AI服务的这个市场起点呢。
+[57.18-60.64] <|zh|><|NEUTRAL|><|BGM|><|withitn|>可能比当年那个云端转型刚开始的时候。
+[60.83-61.12] <|zh|><|EMO_UNKNOWN|><|Speech|><|withitn|>嗯。
+[61.34-62.88] <|zh|><|NEUTRAL|><|BGM|><|withitn|>至少大上10倍。
+[63.04-66.37] <|zh|><|SURPRISED|><|BGM|><|withitn|>1倍，哇哦，云端现在已经是个。
+[66.66-71.30] <|zh|><|NEUTRAL|><|BGM|><|withitn|>4000亿美金的市场了耶对啊，而且AI不只看服务哦。
+[71.55-73.44] <|zh|><|NEUTRAL|><|BGM|><|withitn|>他们连软体这块大饼。
+[73.89-75.20] <|zh|><|NEUTRAL|><|BGM|><|withitn|>都觉得会被颠覆。
+[75.84-84.80] <|zh|><|NEUTRAL|><|BGM|><|withitn|>这个格局听起来嗯真的很不一样。没错，这个十倍云端的比喻确实有冲击力，马上就让人感觉到那个规模感。
+[85.02-110.88] <|zh|><|NEUTRAL|><|BGM|><|withitn|>那至于为什么是现在这个时间点爆发，洪山他们其实归纳了几个关键要素都到位了，像是像是运算能力啦、网络基础啦、数据量啦，还有呃可用的人才，这些条件终于都凑齐了。所以AI的到来感觉不只是必然，甚至有点迫在眉睫了。嗯，条件成熟了。对，而且更让人注意的是那个发展速度。
+[111.07-114.40] <|zh|><|NEUTRAL|><|BGM|><|withitn|>快的吓人，这点我也很勇感。洪山认为。
+[114.56-132.48] <|zh|><|NEUTRAL|><|BGM|><|withitn|>这背后是因为资讯传播的，嗯，他们用了个词叫物理定律改变了物理定律。这怎么说？以前呢像salesfor那样的公司，可能要花很多力气去做行销。大家才知道哦，云端是什么有什么好处。但你看现在的chGPT。
+[132.74-133.18] <|zh|><|NEUTRAL|><|Speech|><|withitn|>对对。
+[133.34-135.17] <|zh|><|ANGRY|><|Speech|><|withitn|>几乎是一夜之间嘛。没错。
+[135.74-138.18] <|zh|><|NEUTRAL|><|Speech|><|withitn|>透过社群平台像raitda。
+[138.46-143.10] <|zh|><|NEUTRAL|><|Speech|><|withitn|>以前的twitter啊，还有全球将近56亿的网络用户。
+[143.36-145.44] <|zh|><|NEUTRAL|><|Speech|><|withitn|>资讯刷一下就扩散出去了。
+[145.89-149.34] <|zh|><|NEUTRAL|><|Speech|><|withitn|>那个技术采用的轨道感觉几乎是畅通无阻。
+[149.76-152.64] <|zh|><|NEUTRAL|><|BGM|><|withitn|>这就大大加速了整个进程。了解了解。
+[152.80-154.02] <|zh|><|NEUTRAL|><|Speech|><|withitn|>随是基础打好了。
+[154.34-159.17] <|zh|><|NEUTRAL|><|BGM|><|withitn|>然后资讯高速公路也铺好了，所以车速就飙起来了，就是这个意思。
+[159.46-162.75] <|zh|><|NEUTRAL|><|BGM|><|withitn|>又快又猛。那在这种快速变化的局势下，我想。
+[162.94-166.46] <|zh|><|NEUTRAL|><|BGM|><|withitn|>身为关注这个领域的你，最想知道的可能是。
+[166.88-168.03] <|zh|><|NEUTRAL|><|Speech|><|withitn|>机会到底在哪里呀？
+[168.54-169.79] <|zh|><|NEUTRAL|><|BGM|><|withitn|>价值会怎么产生？
+[170.21-177.70] <|zh|><|NEUTRAL|><|BGM|><|withitn|>红山队这个看法好像很明确，非常笃定。他们认为主要的价值会出现在应用层。
+[177.92-180.03] <|zh|><|NEUTRAL|><|Speech|><|withitn|>应用层对他们回顾过去。

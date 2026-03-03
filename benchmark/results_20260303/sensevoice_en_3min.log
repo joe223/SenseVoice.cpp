@@ -1,0 +1,80 @@
+sense_voice_small_init_from_file_with_params_no_state: loading model from 'models/sense-voice-small-q4_k.gguf'
+sense_voice_init_with_params_no_state: use gpu    = 0
+sense_voice_init_with_params_no_state: flash attn = 0
+sense_voice_init_with_params_no_state: gpu_device = 0
+sense_voice_init_with_params_no_state: devices    = 3
+sense_voice_init_with_params_no_state: backends   = 3
+sense_voice_model_load: version:      3
+sense_voice_model_load: alignment:   32
+sense_voice_model_load: data offset: 423680
+sense_voice_model_load: loading model
+sense_voice_model_load: n_vocab = 25055
+sense_voice_model_load: n_encoder_hidden_state = 512
+sense_voice_model_load: n_encoder_linear_units = 2048
+sense_voice_model_load: n_encoder_attention_heads  = 4
+sense_voice_model_load: n_encoder_layers = 50
+sense_voice_model_load: n_mels  = 80
+sense_voice_model_load: ftype  = 12
+sense_voice_model_load: vocab[25055] loaded
+sense_voice_model_load: CPU total size =   181.86 MB
+sense_voice_model_load: n_tensors: 1212
+sense_voice_model_load: load SenseVoiceSmall takes 0.143000 second 
+sense_voice_backend_init: using BLAS backend
+sense_voice_backend_init: using CPU backend
+sense_voice_init_state: kv pad  size  =    3.67 MB
+sense_voice_init_state: compute buffer (encoder)   =    3.09 MB
+sense_voice_init_state: compute buffer (encoder)   =   14.04 MB
+sense_voice_init_state: compute buffer (decoder)   =    7.94 MB
+
+system_info: n_threads = 4 / 10 | AVX = 0 | AVX2 = 0 | AVX512 = 0 | FMA = 0 | NEON = 1 | ARM_FMA = 1 | F16C = 0 | FP16_VA = 1 | WASM_SIMD = 0 | SSE3 = 0 | SSSE3 = 0 | VSX = 0 | COREML = 0 | OPENVINO = 0
+
+main: processing audio (2880270 samples, 180.01688 sec) , 4 threads, 1 processors, lang = en...
+
+
+main: decoder audio use 8.603021 s, rtf is 0.047790. 
+
+[0.35-15.01] <|en|><|EMO_UNKNOWN|><|Speech|><|withitn|>Last year the Sken tire went on the Bull Run Live rally in the 2010 Ford SVT Rapttor, I liked it so much, I bought one and here it is, we're going back to Bull Run this year, of course with help from our friends of Black Mag and we're so serious about it we got.
+[15.52-17.98] <|en|><|EMO_UNKNOWN|><|Speech|><|withitn|>2 Valalentine one radar detectors.
+[18.18-18.88] <|en|><|EMO_UNKNOWN|><|Speech|><|withitn|>Oh yeah.
+[20.54-30.24] <|en|><|EMO_UNKNOWN|><|Speech|><|withitn|>We're all set up and the reason we got two is because we're going to be going a little bit faster, we got a 2011 Shelby GT 500 with a 550 horsepower.
+[30.46-35.94] <|en|><|EMO_UNKNOWN|><|Speech|><|withitn|>All aluminummin V8, we are going to be right the action, bringing you guys a video every single day.
+[36.35-39.46] <|en|><|EMO_UNKNOWN|><|Speech|><|withitn|>Live from the Bull Run rally, July 9th to 16th.
+[39.74-41.34] <|en|><|EMO_UNKNOWN|><|Speech|><|withitn|>He only place to watch it.
+[41.54-45.82] <|en|><|EMO_UNKNOWN|><|Speech|><|withitn|>On blackmagshine.com or right here on the S tire.
+[47.84-53.41] <|en|><|EMO_UNKNOWN|><|Speech|><|withitn|>Last year, the Slogan tire won on the Go Run Live rally in the 2010 Ford SBT Rature.
+[53.70-54.53] <|en|><|EMO_UNKNOWN|><|Speech|><|withitn|>I it so much.
+[54.69-55.39] <|en|><|EMO_UNKNOWN|><|Speech|><|withitn|>I bought one.
+[55.71-62.43] <|en|><|EMO_UNKNOWN|><|Speech|><|withitn|>Here it is, but we're going back to Bull Run this year, of course with help from our friends in Black Mag and we're so serious about it got.
+[62.98-65.41] <|en|><|EMO_UNKNOWN|><|Speech|><|withitn|>2 valentine one radar detectors.
+[65.63-66.34] <|en|><|EMO_UNKNOWN|><|Speech|><|withitn|>Oh yeah.
+[68.00-68.90] <|en|><|EMO_UNKNOWN|><|Speech|><|withitn|>We're all set up.
+[69.09-77.66] <|en|><|EMO_UNKNOWN|><|Speech|><|withitn|>And the reason we got two is because we're going to be going a little bit faster, we got a 2011 Shelby GT 500 with a 550 horsepower.
+[77.92-79.20] <|en|><|EMO_UNKNOWN|><|Speech|><|withitn|>All aluminum V8.
+[79.42-83.33] <|en|><|EMO_UNKNOWN|><|Speech|><|withitn|>We are going to be right the action, bringing you guys a video every single day.
+[83.81-86.91] <|en|><|EMO_UNKNOWN|><|Speech|><|withitn|>Live from the Bull Run rally, July 9th to 16th.
+[87.20-88.80] <|en|><|EMO_UNKNOWN|><|Speech|><|withitn|>The only place to watch it.
+[89.02-93.28] <|en|><|EMO_UNKNOWN|><|Speech|><|withitn|>On blackmagicshine.com or right here on the S Ti.
+[95.30-100.90] <|en|><|EMO_UNKNOWN|><|Speech|><|withitn|>Last year, the San tire won on the Bull Run Live rally in the 2010 Ford SBT Rator.
+[101.15-102.91] <|en|><|EMO_UNKNOWN|><|Speech|><|withitn|>I liked it so much, I bought one.
+[103.17-109.28] <|en|><|EMO_UNKNOWN|><|Speech|><|withitn|>Here it is, we're going back to Bull Run this year, of course with help from our friends of Black Mag and we're so serious about it.
+[109.47-109.86] <|en|><|EMO_UNKNOWN|><|Speech|><|withitn|>We got.
+[110.43-112.83] <|en|><|EMO_UNKNOWN|><|Speech|><|withitn|>2 Valentine one radar detectors.
+[113.09-113.79] <|en|><|EMO_UNKNOWN|><|Speech|><|withitn|>Oh yeah.
+[115.46-123.30] <|en|><|EMO_UNKNOWN|><|Speech|><|withitn|>We're all set up and the reason we got two is because we're going to be going a little bit faster, we got a 2011 Shelby GT 500.
+[123.52-125.15] <|en|><|EMO_UNKNOWN|><|Speech|><|withitn|>550 horsepower.
+[125.38-128.42] <|en|><|EMO_UNKNOWN|><|Speech|><|withitn|>All aluminum V8, we are going to be right in the action.
+[128.64-130.91] <|en|><|EMO_UNKNOWN|><|Speech|><|withitn|>Bring you guys a video every single day.
+[131.30-134.40] <|en|><|EMO_UNKNOWN|><|Speech|><|withitn|>Live from the Bull Run rally, July 9th to 16.
+[134.69-136.26] <|en|><|EMO_UNKNOWN|><|Speech|><|withitn|>The only place to watch it.
+[136.42-140.80] <|en|><|EMO_UNKNOWN|><|Speech|><|withitn|>It's on blackmagicshine.com or right here on the S tirere.
+[142.75-148.26] <|en|><|EMO_UNKNOWN|><|Speech|><|withitn|>Last year, the Sken tire won on the Bull Run Live rally in the 2010 Ford SBT Rator.
+[148.61-150.37] <|en|><|EMO_UNKNOWN|><|Speech|><|withitn|>I it so much, I bought one.
+[150.62-156.74] <|en|><|EMO_UNKNOWN|><|Speech|><|withitn|>Here it is, but we're going back to Bo Run this year, of course with help from our friends of Black Mag and we're so serious about it.
+[156.96-157.38] <|en|><|EMO_UNKNOWN|><|Speech|><|withitn|>We got.
+[157.89-160.35] <|en|><|EMO_UNKNOWN|><|Speech|><|withitn|>2 ventine one radar detectors.
+[160.54-161.25] <|en|><|EMO_UNKNOWN|><|Speech|><|withitn|>Oh, yeah.
+[162.94-163.84] <|en|><|EMO_UNKNOWN|><|Speech|><|withitn|>We're all set up.
+[164.03-170.75] <|en|><|EMO_UNKNOWN|><|Speech|><|withitn|>And the reason we got two is because we're going to be going a little bit faster, we got a 2011 Shelby GT 500.
+[170.98-174.18] <|en|><|EMO_UNKNOWN|><|Speech|><|withitn|>The 550 horsepower, all aluminum V8.
+[174.34-178.37] <|en|><|EMO_UNKNOWN|><|Speech|><|withitn|>We are going to be right in the action, bringing you guys a video every single day.
+[178.75-180.02] <|en|><|EMO_UNKNOWN|><|Speech|><|withitn|>Live from the Bull Run era.

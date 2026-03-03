@@ -1,0 +1,128 @@
+[
+{
+  "directory": "/Users/bytedance/git/SenseVoice.cpp/build-windows/sense-voice/csrc/third-party/ggml/src",
+  "command": "/opt/homebrew/bin/x86_64-w64-mingw32-gcc -DGGML_SCHED_MAX_COPIES=4 -D_CRT_SECURE_NO_WARNINGS -D_WIN32_WINNT=0x602 -D_XOPEN_SOURCE=600 @CMakeFiles/ggml-base.dir/includes_C.rsp -O3 -DNDEBUG -std=gnu11 -Wshadow -Wstrict-prototypes -Wpointer-arith -Wmissing-prototypes -Werror=implicit-int -Werror=implicit-function-declaration -Wall -Wextra -Wpedantic -Wcast-qual -Wno-unused-function -Wdouble-promotion -o CMakeFiles/ggml-base.dir/ggml.c.obj -c /Users/bytedance/git/SenseVoice.cpp/sense-voice/csrc/third-party/ggml/src/ggml.c",
+  "file": "/Users/bytedance/git/SenseVoice.cpp/sense-voice/csrc/third-party/ggml/src/ggml.c",
+  "output": "sense-voice/csrc/third-party/ggml/src/CMakeFiles/ggml-base.dir/ggml.c.obj"
+},
+{
+  "directory": "/Users/bytedance/git/SenseVoice.cpp/build-windows/sense-voice/csrc/third-party/ggml/src",
+  "command": "/opt/homebrew/bin/x86_64-w64-mingw32-g++ -DGGML_SCHED_MAX_COPIES=4 -D_CRT_SECURE_NO_WARNINGS -D_WIN32_WINNT=0x602 -D_XOPEN_SOURCE=600 @CMakeFiles/ggml-base.dir/includes_CXX.rsp  -Wall -pthread -O3 -O3 -DNDEBUG -std=gnu++17 -Wmissing-declarations -Wmissing-noreturn -Wall -Wextra -Wpedantic -Wcast-qual -Wno-unused-function -Wno-array-bounds -Wextra-semi -o CMakeFiles/ggml-base.dir/ggml.cpp.obj -c /Users/bytedance/git/SenseVoice.cpp/sense-voice/csrc/third-party/ggml/src/ggml.cpp",
+  "file": "/Users/bytedance/git/SenseVoice.cpp/sense-voice/csrc/third-party/ggml/src/ggml.cpp",
+  "output": "sense-voice/csrc/third-party/ggml/src/CMakeFiles/ggml-base.dir/ggml.cpp.obj"
+},
+{
+  "directory": "/Users/bytedance/git/SenseVoice.cpp/build-windows/sense-voice/csrc/third-party/ggml/src",
+  "command": "/opt/homebrew/bin/x86_64-w64-mingw32-gcc -DGGML_SCHED_MAX_COPIES=4 -D_CRT_SECURE_NO_WARNINGS -D_WIN32_WINNT=0x602 -D_XOPEN_SOURCE=600 @CMakeFiles/ggml-base.dir/includes_C.rsp -O3 -DNDEBUG -std=gnu11 -Wshadow -Wstrict-prototypes -Wpointer-arith -Wmissing-prototypes -Werror=implicit-int -Werror=implicit-function-declaration -Wall -Wextra -Wpedantic -Wcast-qual -Wno-unused-function -Wdouble-promotion -o CMakeFiles/ggml-base.dir/ggml-alloc.c.obj -c /Users/bytedance/git/SenseVoice.cpp/sense-voice/csrc/third-party/ggml/src/ggml-alloc.c",
+  "file": "/Users/bytedance/git/SenseVoice.cpp/sense-voice/csrc/third-party/ggml/src/ggml-alloc.c",
+  "output": "sense-voice/csrc/third-party/ggml/src/CMakeFiles/ggml-base.dir/ggml-alloc.c.obj"
+},
+{
+  "directory": "/Users/bytedance/git/SenseVoice.cpp/build-windows/sense-voice/csrc/third-party/ggml/src",
+  "command": "/opt/homebrew/bin/x86_64-w64-mingw32-g++ -DGGML_SCHED_MAX_COPIES=4 -D_CRT_SECURE_NO_WARNINGS -D_WIN32_WINNT=0x602 -D_XOPEN_SOURCE=600 @CMakeFiles/ggml-base.dir/includes_CXX.rsp  -Wall -pthread -O3 -O3 -DNDEBUG -std=gnu++17 -Wmissing-declarations -Wmissing-noreturn -Wall -Wextra -Wpedantic -Wcast-qual -Wno-unused-function -Wno-array-bounds -Wextra-semi -o CMakeFiles/ggml-base.dir/ggml-backend.cpp.obj -c /Users/bytedance/git/SenseVoice.cpp/sense-voice/csrc/third-party/ggml/src/ggml-backend.cpp",
+  "file": "/Users/bytedance/git/SenseVoice.cpp/sense-voice/csrc/third-party/ggml/src/ggml-backend.cpp",
+  "output": "sense-voice/csrc/third-party/ggml/src/CMakeFiles/ggml-base.dir/ggml-backend.cpp.obj"
+},
+{
+  "directory": "/Users/bytedance/git/SenseVoice.cpp/build-windows/sense-voice/csrc/third-party/ggml/src",
+  "command": "/opt/homebrew/bin/x86_64-w64-mingw32-g++ -DGGML_SCHED_MAX_COPIES=4 -D_CRT_SECURE_NO_WARNINGS -D_WIN32_WINNT=0x602 -D_XOPEN_SOURCE=600 @CMakeFiles/ggml-base.dir/includes_CXX.rsp  -Wall -pthread -O3 -O3 -DNDEBUG -std=gnu++17 -Wmissing-declarations -Wmissing-noreturn -Wall -Wextra -Wpedantic -Wcast-qual -Wno-unused-function -Wno-array-bounds -Wextra-semi -o CMakeFiles/ggml-base.dir/ggml-opt.cpp.obj -c /Users/bytedance/git/SenseVoice.cpp/sense-voice/csrc/third-party/ggml/src/ggml-opt.cpp",
+  "file": "/Users/bytedance/git/SenseVoice.cpp/sense-voice/csrc/third-party/ggml/src/ggml-opt.cpp",
+  "output": "sense-voice/csrc/third-party/ggml/src/CMakeFiles/ggml-base.dir/ggml-opt.cpp.obj"
+},
+{
+  "directory": "/Users/bytedance/git/SenseVoice.cpp/build-windows/sense-voice/csrc/third-party/ggml/src",
+  "command": "/opt/homebrew/bin/x86_64-w64-mingw32-g++ -DGGML_SCHED_MAX_COPIES=4 -D_CRT_SECURE_NO_WARNINGS -D_WIN32_WINNT=0x602 -D_XOPEN_SOURCE=600 @CMakeFiles/ggml-base.dir/includes_CXX.rsp  -Wall -pthread -O3 -O3 -DNDEBUG -std=gnu++17 -Wmissing-declarations -Wmissing-noreturn -Wall -Wextra -Wpedantic -Wcast-qual -Wno-unused-function -Wno-array-bounds -Wextra-semi -o CMakeFiles/ggml-base.dir/ggml-threading.cpp.obj -c /Users/bytedance/git/SenseVoice.cpp/sense-voice/csrc/third-party/ggml/src/ggml-threading.cpp",
+  "file": "/Users/bytedance/git/SenseVoice.cpp/sense-voice/csrc/third-party/ggml/src/ggml-threading.cpp",
+  "output": "sense-voice/csrc/third-party/ggml/src/CMakeFiles/ggml-base.dir/ggml-threading.cpp.obj"
+},
+{
+  "directory": "/Users/bytedance/git/SenseVoice.cpp/build-windows/sense-voice/csrc/third-party/ggml/src",
+  "command": "/opt/homebrew/bin/x86_64-w64-mingw32-gcc -DGGML_SCHED_MAX_COPIES=4 -D_CRT_SECURE_NO_WARNINGS -D_WIN32_WINNT=0x602 -D_XOPEN_SOURCE=600 @CMakeFiles/ggml-base.dir/includes_C.rsp -O3 -DNDEBUG -std=gnu11 -Wshadow -Wstrict-prototypes -Wpointer-arith -Wmissing-prototypes -Werror=implicit-int -Werror=implicit-function-declaration -Wall -Wextra -Wpedantic -Wcast-qual -Wno-unused-function -Wdouble-promotion -o CMakeFiles/ggml-base.dir/ggml-quants.c.obj -c /Users/bytedance/git/SenseVoice.cpp/sense-voice/csrc/third-party/ggml/src/ggml-quants.c",
+  "file": "/Users/bytedance/git/SenseVoice.cpp/sense-voice/csrc/third-party/ggml/src/ggml-quants.c",
+  "output": "sense-voice/csrc/third-party/ggml/src/CMakeFiles/ggml-base.dir/ggml-quants.c.obj"
+},
+{
+  "directory": "/Users/bytedance/git/SenseVoice.cpp/build-windows/sense-voice/csrc/third-party/ggml/src",
+  "command": "/opt/homebrew/bin/x86_64-w64-mingw32-g++ -DGGML_SCHED_MAX_COPIES=4 -D_CRT_SECURE_NO_WARNINGS -D_WIN32_WINNT=0x602 -D_XOPEN_SOURCE=600 @CMakeFiles/ggml-base.dir/includes_CXX.rsp  -Wall -pthread -O3 -O3 -DNDEBUG -std=gnu++17 -Wmissing-declarations -Wmissing-noreturn -Wall -Wextra -Wpedantic -Wcast-qual -Wno-unused-function -Wno-array-bounds -Wextra-semi -o CMakeFiles/ggml-base.dir/gguf.cpp.obj -c /Users/bytedance/git/SenseVoice.cpp/sense-voice/csrc/third-party/ggml/src/gguf.cpp",
+  "file": "/Users/bytedance/git/SenseVoice.cpp/sense-voice/csrc/third-party/ggml/src/gguf.cpp",
+  "output": "sense-voice/csrc/third-party/ggml/src/CMakeFiles/ggml-base.dir/gguf.cpp.obj"
+},
+{
+  "directory": "/Users/bytedance/git/SenseVoice.cpp/build-windows/sense-voice/csrc/third-party/ggml/src",
+  "command": "/opt/homebrew/bin/x86_64-w64-mingw32-gcc -DGGML_SCHED_MAX_COPIES=4 -DGGML_USE_CPU_REPACK -D_CRT_SECURE_NO_WARNINGS -D_WIN32_WINNT=0x602 -D_XOPEN_SOURCE=600 @CMakeFiles/ggml-cpu.dir/includes_C.rsp -O3 -DNDEBUG -std=gnu11 -Wshadow -Wstrict-prototypes -Wpointer-arith -Wmissing-prototypes -Werror=implicit-int -Werror=implicit-function-declaration -Wall -Wextra -Wpedantic -Wcast-qual -Wno-unused-function -Wdouble-promotion -DGGML_CPU_GENERIC -o CMakeFiles/ggml-cpu.dir/ggml-cpu/ggml-cpu.c.obj -c /Users/bytedance/git/SenseVoice.cpp/sense-voice/csrc/third-party/ggml/src/ggml-cpu/ggml-cpu.c",
+  "file": "/Users/bytedance/git/SenseVoice.cpp/sense-voice/csrc/third-party/ggml/src/ggml-cpu/ggml-cpu.c",
+  "output": "sense-voice/csrc/third-party/ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/ggml-cpu.c.obj"
+},
+{
+  "directory": "/Users/bytedance/git/SenseVoice.cpp/build-windows/sense-voice/csrc/third-party/ggml/src",
+  "command": "/opt/homebrew/bin/x86_64-w64-mingw32-g++ -DGGML_SCHED_MAX_COPIES=4 -DGGML_USE_CPU_REPACK -D_CRT_SECURE_NO_WARNINGS -D_WIN32_WINNT=0x602 -D_XOPEN_SOURCE=600 @CMakeFiles/ggml-cpu.dir/includes_CXX.rsp  -Wall -pthread -O3 -O3 -DNDEBUG -std=gnu++17 -Wmissing-declarations -Wmissing-noreturn -Wall -Wextra -Wpedantic -Wcast-qual -Wno-unused-function -Wno-array-bounds -Wextra-semi -DGGML_CPU_GENERIC -o CMakeFiles/ggml-cpu.dir/ggml-cpu/ggml-cpu.cpp.obj -c /Users/bytedance/git/SenseVoice.cpp/sense-voice/csrc/third-party/ggml/src/ggml-cpu/ggml-cpu.cpp",
+  "file": "/Users/bytedance/git/SenseVoice.cpp/sense-voice/csrc/third-party/ggml/src/ggml-cpu/ggml-cpu.cpp",
+  "output": "sense-voice/csrc/third-party/ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/ggml-cpu.cpp.obj"
+},
+{
+  "directory": "/Users/bytedance/git/SenseVoice.cpp/build-windows/sense-voice/csrc/third-party/ggml/src",
+  "command": "/opt/homebrew/bin/x86_64-w64-mingw32-g++ -DGGML_SCHED_MAX_COPIES=4 -DGGML_USE_CPU_REPACK -D_CRT_SECURE_NO_WARNINGS -D_WIN32_WINNT=0x602 -D_XOPEN_SOURCE=600 @CMakeFiles/ggml-cpu.dir/includes_CXX.rsp  -Wall -pthread -O3 -O3 -DNDEBUG -std=gnu++17 -Wmissing-declarations -Wmissing-noreturn -Wall -Wextra -Wpedantic -Wcast-qual -Wno-unused-function -Wno-array-bounds -Wextra-semi -DGGML_CPU_GENERIC -o CMakeFiles/ggml-cpu.dir/ggml-cpu/repack.cpp.obj -c /Users/bytedance/git/SenseVoice.cpp/sense-voice/csrc/third-party/ggml/src/ggml-cpu/repack.cpp",
+  "file": "/Users/bytedance/git/SenseVoice.cpp/sense-voice/csrc/third-party/ggml/src/ggml-cpu/repack.cpp",
+  "output": "sense-voice/csrc/third-party/ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/repack.cpp.obj"
+},
+{
+  "directory": "/Users/bytedance/git/SenseVoice.cpp/build-windows/sense-voice/csrc/third-party/ggml/src",
+  "command": "/opt/homebrew/bin/x86_64-w64-mingw32-g++ -DGGML_SCHED_MAX_COPIES=4 -DGGML_USE_CPU_REPACK -D_CRT_SECURE_NO_WARNINGS -D_WIN32_WINNT=0x602 -D_XOPEN_SOURCE=600 @CMakeFiles/ggml-cpu.dir/includes_CXX.rsp  -Wall -pthread -O3 -O3 -DNDEBUG -std=gnu++17 -Wmissing-declarations -Wmissing-noreturn -Wall -Wextra -Wpedantic -Wcast-qual -Wno-unused-function -Wno-array-bounds -Wextra-semi -DGGML_CPU_GENERIC -o CMakeFiles/ggml-cpu.dir/ggml-cpu/hbm.cpp.obj -c /Users/bytedance/git/SenseVoice.cpp/sense-voice/csrc/third-party/ggml/src/ggml-cpu/hbm.cpp",
+  "file": "/Users/bytedance/git/SenseVoice.cpp/sense-voice/csrc/third-party/ggml/src/ggml-cpu/hbm.cpp",
+  "output": "sense-voice/csrc/third-party/ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/hbm.cpp.obj"
+},
+{
+  "directory": "/Users/bytedance/git/SenseVoice.cpp/build-windows/sense-voice/csrc/third-party/ggml/src",
+  "command": "/opt/homebrew/bin/x86_64-w64-mingw32-gcc -DGGML_SCHED_MAX_COPIES=4 -DGGML_USE_CPU_REPACK -D_CRT_SECURE_NO_WARNINGS -D_WIN32_WINNT=0x602 -D_XOPEN_SOURCE=600 @CMakeFiles/ggml-cpu.dir/includes_C.rsp -O3 -DNDEBUG -std=gnu11 -Wshadow -Wstrict-prototypes -Wpointer-arith -Wmissing-prototypes -Werror=implicit-int -Werror=implicit-function-declaration -Wall -Wextra -Wpedantic -Wcast-qual -Wno-unused-function -Wdouble-promotion -DGGML_CPU_GENERIC -o CMakeFiles/ggml-cpu.dir/ggml-cpu/quants.c.obj -c /Users/bytedance/git/SenseVoice.cpp/sense-voice/csrc/third-party/ggml/src/ggml-cpu/quants.c",
+  "file": "/Users/bytedance/git/SenseVoice.cpp/sense-voice/csrc/third-party/ggml/src/ggml-cpu/quants.c",
+  "output": "sense-voice/csrc/third-party/ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/quants.c.obj"
+},
+{
+  "directory": "/Users/bytedance/git/SenseVoice.cpp/build-windows/sense-voice/csrc/third-party/ggml/src",
+  "command": "/opt/homebrew/bin/x86_64-w64-mingw32-g++ -DGGML_SCHED_MAX_COPIES=4 -DGGML_USE_CPU_REPACK -D_CRT_SECURE_NO_WARNINGS -D_WIN32_WINNT=0x602 -D_XOPEN_SOURCE=600 @CMakeFiles/ggml-cpu.dir/includes_CXX.rsp  -Wall -pthread -O3 -O3 -DNDEBUG -std=gnu++17 -Wmissing-declarations -Wmissing-noreturn -Wall -Wextra -Wpedantic -Wcast-qual -Wno-unused-function -Wno-array-bounds -Wextra-semi -DGGML_CPU_GENERIC -o CMakeFiles/ggml-cpu.dir/ggml-cpu/traits.cpp.obj -c /Users/bytedance/git/SenseVoice.cpp/sense-voice/csrc/third-party/ggml/src/ggml-cpu/traits.cpp",
+  "file": "/Users/bytedance/git/SenseVoice.cpp/sense-voice/csrc/third-party/ggml/src/ggml-cpu/traits.cpp",
+  "output": "sense-voice/csrc/third-party/ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/traits.cpp.obj"
+},
+{
+  "directory": "/Users/bytedance/git/SenseVoice.cpp/build-windows/sense-voice/csrc/third-party/ggml/src",
+  "command": "/opt/homebrew/bin/x86_64-w64-mingw32-g++ -DGGML_SCHED_MAX_COPIES=4 -DGGML_USE_CPU_REPACK -D_CRT_SECURE_NO_WARNINGS -D_WIN32_WINNT=0x602 -D_XOPEN_SOURCE=600 @CMakeFiles/ggml-cpu.dir/includes_CXX.rsp  -Wall -pthread -O3 -O3 -DNDEBUG -std=gnu++17 -Wmissing-declarations -Wmissing-noreturn -Wall -Wextra -Wpedantic -Wcast-qual -Wno-unused-function -Wno-array-bounds -Wextra-semi -DGGML_CPU_GENERIC -o CMakeFiles/ggml-cpu.dir/ggml-cpu/amx/amx.cpp.obj -c /Users/bytedance/git/SenseVoice.cpp/sense-voice/csrc/third-party/ggml/src/ggml-cpu/amx/amx.cpp",
+  "file": "/Users/bytedance/git/SenseVoice.cpp/sense-voice/csrc/third-party/ggml/src/ggml-cpu/amx/amx.cpp",
+  "output": "sense-voice/csrc/third-party/ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/amx/amx.cpp.obj"
+},
+{
+  "directory": "/Users/bytedance/git/SenseVoice.cpp/build-windows/sense-voice/csrc/third-party/ggml/src",
+  "command": "/opt/homebrew/bin/x86_64-w64-mingw32-g++ -DGGML_SCHED_MAX_COPIES=4 -DGGML_USE_CPU_REPACK -D_CRT_SECURE_NO_WARNINGS -D_WIN32_WINNT=0x602 -D_XOPEN_SOURCE=600 @CMakeFiles/ggml-cpu.dir/includes_CXX.rsp  -Wall -pthread -O3 -O3 -DNDEBUG -std=gnu++17 -Wmissing-declarations -Wmissing-noreturn -Wall -Wextra -Wpedantic -Wcast-qual -Wno-unused-function -Wno-array-bounds -Wextra-semi -DGGML_CPU_GENERIC -o CMakeFiles/ggml-cpu.dir/ggml-cpu/amx/mmq.cpp.obj -c /Users/bytedance/git/SenseVoice.cpp/sense-voice/csrc/third-party/ggml/src/ggml-cpu/amx/mmq.cpp",
+  "file": "/Users/bytedance/git/SenseVoice.cpp/sense-voice/csrc/third-party/ggml/src/ggml-cpu/amx/mmq.cpp",
+  "output": "sense-voice/csrc/third-party/ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/amx/mmq.cpp.obj"
+},
+{
+  "directory": "/Users/bytedance/git/SenseVoice.cpp/build-windows/sense-voice/csrc/third-party/ggml/src",
+  "command": "/opt/homebrew/bin/x86_64-w64-mingw32-g++ -DGGML_SCHED_MAX_COPIES=4 -DGGML_USE_CPU_REPACK -D_CRT_SECURE_NO_WARNINGS -D_WIN32_WINNT=0x602 -D_XOPEN_SOURCE=600 @CMakeFiles/ggml-cpu.dir/includes_CXX.rsp  -Wall -pthread -O3 -O3 -DNDEBUG -std=gnu++17 -Wmissing-declarations -Wmissing-noreturn -Wall -Wextra -Wpedantic -Wcast-qual -Wno-unused-function -Wno-array-bounds -Wextra-semi -DGGML_CPU_GENERIC -o CMakeFiles/ggml-cpu.dir/ggml-cpu/binary-ops.cpp.obj -c /Users/bytedance/git/SenseVoice.cpp/sense-voice/csrc/third-party/ggml/src/ggml-cpu/binary-ops.cpp",
+  "file": "/Users/bytedance/git/SenseVoice.cpp/sense-voice/csrc/third-party/ggml/src/ggml-cpu/binary-ops.cpp",
+  "output": "sense-voice/csrc/third-party/ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/binary-ops.cpp.obj"
+},
+{
+  "directory": "/Users/bytedance/git/SenseVoice.cpp/build-windows/sense-voice/csrc/third-party/ggml/src",
+  "command": "/opt/homebrew/bin/x86_64-w64-mingw32-g++ -DGGML_SCHED_MAX_COPIES=4 -DGGML_USE_CPU_REPACK -D_CRT_SECURE_NO_WARNINGS -D_WIN32_WINNT=0x602 -D_XOPEN_SOURCE=600 @CMakeFiles/ggml-cpu.dir/includes_CXX.rsp  -Wall -pthread -O3 -O3 -DNDEBUG -std=gnu++17 -Wmissing-declarations -Wmissing-noreturn -Wall -Wextra -Wpedantic -Wcast-qual -Wno-unused-function -Wno-array-bounds -Wextra-semi -DGGML_CPU_GENERIC -o CMakeFiles/ggml-cpu.dir/ggml-cpu/unary-ops.cpp.obj -c /Users/bytedance/git/SenseVoice.cpp/sense-voice/csrc/third-party/ggml/src/ggml-cpu/unary-ops.cpp",
+  "file": "/Users/bytedance/git/SenseVoice.cpp/sense-voice/csrc/third-party/ggml/src/ggml-cpu/unary-ops.cpp",
+  "output": "sense-voice/csrc/third-party/ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/unary-ops.cpp.obj"
+},
+{
+  "directory": "/Users/bytedance/git/SenseVoice.cpp/build-windows/sense-voice/csrc/third-party/ggml/src",
+  "command": "/opt/homebrew/bin/x86_64-w64-mingw32-g++ -DGGML_SCHED_MAX_COPIES=4 -DGGML_USE_CPU_REPACK -D_CRT_SECURE_NO_WARNINGS -D_WIN32_WINNT=0x602 -D_XOPEN_SOURCE=600 @CMakeFiles/ggml-cpu.dir/includes_CXX.rsp  -Wall -pthread -O3 -O3 -DNDEBUG -std=gnu++17 -Wmissing-declarations -Wmissing-noreturn -Wall -Wextra -Wpedantic -Wcast-qual -Wno-unused-function -Wno-array-bounds -Wextra-semi -DGGML_CPU_GENERIC -o CMakeFiles/ggml-cpu.dir/ggml-cpu/vec.cpp.obj -c /Users/bytedance/git/SenseVoice.cpp/sense-voice/csrc/third-party/ggml/src/ggml-cpu/vec.cpp",
+  "file": "/Users/bytedance/git/SenseVoice.cpp/sense-voice/csrc/third-party/ggml/src/ggml-cpu/vec.cpp",
+  "output": "sense-voice/csrc/third-party/ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/vec.cpp.obj"
+},
+{
+  "directory": "/Users/bytedance/git/SenseVoice.cpp/build-windows/sense-voice/csrc/third-party/ggml/src",
+  "command": "/opt/homebrew/bin/x86_64-w64-mingw32-g++ -DGGML_SCHED_MAX_COPIES=4 -DGGML_USE_CPU_REPACK -D_CRT_SECURE_NO_WARNINGS -D_WIN32_WINNT=0x602 -D_XOPEN_SOURCE=600 @CMakeFiles/ggml-cpu.dir/includes_CXX.rsp  -Wall -pthread -O3 -O3 -DNDEBUG -std=gnu++17 -Wmissing-declarations -Wmissing-noreturn -Wall -Wextra -Wpedantic -Wcast-qual -Wno-unused-function -Wno-array-bounds -Wextra-semi -DGGML_CPU_GENERIC -o CMakeFiles/ggml-cpu.dir/ggml-cpu/ops.cpp.obj -c /Users/bytedance/git/SenseVoice.cpp/sense-voice/csrc/third-party/ggml/src/ggml-cpu/ops.cpp",
+  "file": "/Users/bytedance/git/SenseVoice.cpp/sense-voice/csrc/third-party/ggml/src/ggml-cpu/ops.cpp",
+  "output": "sense-voice/csrc/third-party/ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/ops.cpp.obj"
+},
+{
+  "directory": "/Users/bytedance/git/SenseVoice.cpp/build-windows/sense-voice/csrc/third-party/ggml/src",
+  "command": "/opt/homebrew/bin/x86_64-w64-mingw32-g++ -DGGML_SCHED_MAX_COPIES=4 -DGGML_USE_CPU -D_CRT_SECURE_NO_WARNINGS -D_WIN32_WINNT=0x602 -D_XOPEN_SOURCE=600 @CMakeFiles/ggml.dir/includes_CXX.rsp  -Wall -pthread -O3 -O3 -DNDEBUG -std=gnu++17 -Wmissing-declarations -Wmissing-noreturn -Wall -Wextra -Wpedantic -Wcast-qual -Wno-unused-function -Wno-array-bounds -Wextra-semi -o CMakeFiles/ggml.dir/ggml-backend-reg.cpp.obj -c /Users/bytedance/git/SenseVoice.cpp/sense-voice/csrc/third-party/ggml/src/ggml-backend-reg.cpp",
+  "file": "/Users/bytedance/git/SenseVoice.cpp/sense-voice/csrc/third-party/ggml/src/ggml-backend-reg.cpp",
+  "output": "sense-voice/csrc/third-party/ggml/src/CMakeFiles/ggml.dir/ggml-backend-reg.cpp.obj"
+}
+]

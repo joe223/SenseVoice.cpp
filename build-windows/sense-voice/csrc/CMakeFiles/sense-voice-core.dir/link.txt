@@ -1,0 +1,2 @@
+/opt/homebrew/bin/x86_64-w64-mingw32-ar qc ../../lib/libsense-voice-core.a "CMakeFiles/sense-voice-core.dir/common.cc.obj" "CMakeFiles/sense-voice-core.dir/sense-voice-frontend.cc.obj" "CMakeFiles/sense-voice-core.dir/fftsg.cc.obj" "CMakeFiles/sense-voice-core.dir/sense-voice-encoder.cc.obj" "CMakeFiles/sense-voice-core.dir/sense-voice-decoder.cc.obj" "CMakeFiles/sense-voice-core.dir/sense-voice.cc.obj" "CMakeFiles/sense-voice-core.dir/silero-vad.cc.obj"
+/opt/homebrew/bin/x86_64-w64-mingw32-ranlib ../../lib/libsense-voice-core.a

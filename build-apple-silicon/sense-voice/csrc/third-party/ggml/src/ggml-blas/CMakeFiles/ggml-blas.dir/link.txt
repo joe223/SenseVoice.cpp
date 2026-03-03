@@ -1,0 +1,2 @@
+/usr/bin/ar qc ../../../../../../lib/libggml-blas.a "CMakeFiles/ggml-blas.dir/ggml-blas.cpp.o"
+/usr/bin/ranlib ../../../../../../lib/libggml-blas.a

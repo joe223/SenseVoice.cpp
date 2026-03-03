@@ -1,0 +1,2 @@
+/usr/bin/ar qc ../../../../../lib/libggml.a "CMakeFiles/ggml.dir/ggml-backend-reg.cpp.o"
+/usr/bin/ranlib ../../../../../lib/libggml.a

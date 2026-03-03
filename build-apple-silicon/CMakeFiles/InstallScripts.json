@@ -1,0 +1,18 @@
+{
+	"InstallScripts" : 
+	[
+		"/Users/bytedance/git/SenseVoice.cpp/build-apple-silicon/cmake_install.cmake",
+		"/Users/bytedance/git/SenseVoice.cpp/build-apple-silicon/sense-voice/csrc/third-party/ggml/cmake_install.cmake",
+		"/Users/bytedance/git/SenseVoice.cpp/build-apple-silicon/sense-voice/csrc/third-party/ggml/src/cmake_install.cmake",
+		"/Users/bytedance/git/SenseVoice.cpp/build-apple-silicon/sense-voice/csrc/third-party/ggml/src/ggml-cpu/cmake_install.cmake",
+		"/Users/bytedance/git/SenseVoice.cpp/build-apple-silicon/sense-voice/csrc/third-party/ggml/src/ggml-blas/cmake_install.cmake",
+		"/Users/bytedance/git/SenseVoice.cpp/build-apple-silicon/sense-voice/csrc/third-party/ggml/src/ggml-metal/cmake_install.cmake",
+		"/Users/bytedance/git/SenseVoice.cpp/build-apple-silicon/sense-voice/cmake_install.cmake",
+		"/Users/bytedance/git/SenseVoice.cpp/build-apple-silicon/sense-voice/csrc/cmake_install.cmake",
+		"/Users/bytedance/git/SenseVoice.cpp/build-apple-silicon/examples/cmake_install.cmake",
+		"/Users/bytedance/git/SenseVoice.cpp/build-apple-silicon/examples/quantize/cmake_install.cmake",
+		"/Users/bytedance/git/SenseVoice.cpp/build-apple-silicon/examples/zcr_main/cmake_install.cmake",
+		"/Users/bytedance/git/SenseVoice.cpp/build-apple-silicon/examples/stream/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

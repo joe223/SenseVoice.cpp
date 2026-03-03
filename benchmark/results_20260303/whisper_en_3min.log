@@ -1,0 +1,106 @@
+whisper_init_from_file_with_params_no_state: loading model from 'models/ggml-base.bin'
+whisper_init_with_params_no_state: use gpu    = 1
+whisper_init_with_params_no_state: flash attn = 1
+whisper_init_with_params_no_state: gpu_device = 0
+whisper_init_with_params_no_state: dtw        = 0
+ggml_metal_device_init: tensor API disabled for pre-M5 and pre-A19 devices
+ggml_metal_library_init: using embedded metal library
+ggml_metal_library_init: loaded in 0.035 sec
+ggml_metal_rsets_init: creating a residency set collection (keep_alive = 180 s)
+ggml_metal_device_init: GPU name:   Apple M1 Pro
+ggml_metal_device_init: GPU family: MTLGPUFamilyApple7  (1007)
+ggml_metal_device_init: GPU family: MTLGPUFamilyCommon3 (3003)
+ggml_metal_device_init: GPU family: MTLGPUFamilyMetal4  (5002)
+ggml_metal_device_init: simdgroup reduction   = true
+ggml_metal_device_init: simdgroup matrix mul. = true
+ggml_metal_device_init: has unified memory    = true
+ggml_metal_device_init: has bfloat            = true
+ggml_metal_device_init: has tensor            = false
+ggml_metal_device_init: use residency sets    = true
+ggml_metal_device_init: use shared buffers    = true
+ggml_metal_device_init: recommendedMaxWorkingSetSize  = 26800.60 MB
+whisper_init_with_params_no_state: devices    = 3
+whisper_init_with_params_no_state: backends   = 3
+whisper_model_load: loading model
+whisper_model_load: n_vocab       = 51865
+whisper_model_load: n_audio_ctx   = 1500
+whisper_model_load: n_audio_state = 512
+whisper_model_load: n_audio_head  = 8
+whisper_model_load: n_audio_layer = 6
+whisper_model_load: n_text_ctx    = 448
+whisper_model_load: n_text_state  = 512
+whisper_model_load: n_text_head   = 8
+whisper_model_load: n_text_layer  = 6
+whisper_model_load: n_mels        = 80
+whisper_model_load: ftype         = 1
+whisper_model_load: qntvr         = 0
+whisper_model_load: type          = 2 (base)
+whisper_model_load: adding 1608 extra tokens
+whisper_model_load: n_langs       = 99
+whisper_model_load:        Metal total size =   147.37 MB
+whisper_model_load: model size    =  147.37 MB
+whisper_backend_init_gpu: device 0: Metal (type: 1)
+whisper_backend_init_gpu: found GPU device 0: Metal (type: 1, cnt: 0)
+whisper_backend_init_gpu: using Metal backend
+ggml_metal_init: allocating
+ggml_metal_init: found device: Apple M1 Pro
+ggml_metal_init: picking default device: Apple M1 Pro
+ggml_metal_init: use fusion         = true
+ggml_metal_init: use concurrency    = true
+ggml_metal_init: use graph optimize = true
+whisper_backend_init: using BLAS backend
+whisper_init_state: kv self size  =    6.29 MB
+whisper_init_state: kv cross size =   18.87 MB
+whisper_init_state: kv pad  size  =    3.15 MB
+whisper_init_state: compute buffer (conv)   =   17.24 MB
+whisper_init_state: compute buffer (encode) =   26.31 MB
+whisper_init_state: compute buffer (cross)  =   10.81 MB
+whisper_init_state: compute buffer (decode) =   97.29 MB
+
+system_info: n_threads = 4 / 10 | WHISPER : COREML = 0 | OPENVINO = 0 | Metal : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | DOTPROD = 1 | ACCELERATE = 1 | REPACK = 1 | 
+
+main: processing 'test_assets/en_3min.wav' (2880270 samples, 180.0 sec), 4 threads, 1 processors, 5 beams + best of 5, lang = en, task = transcribe, timestamps = 1 ...
+
+
+[00:00:00.000 --> 00:00:05.600]   Last year, the smoking tire went on the Bull Run live rally in the 2010 Ford SBT Raptor.
+[00:00:05.600 --> 00:00:10.560]   I liked it so much. I bought one. Here it is. We're going back to Bull Run this year.
+[00:00:10.560 --> 00:00:14.160]   Of course, we'll help from our friends at Black Magic. And we're so serious about it.
+[00:00:14.160 --> 00:00:18.640]   We got two Valentine one, radar detectors. Oh yeah.
+[00:00:18.640 --> 00:00:25.040]   So we're all set up. And the reason we got two is because we're going to be going a little bit faster.
+[00:00:25.040 --> 00:00:32.880]   We got a 2011 Shelby GT500, the 550 horsepower, all aluminum V8. We are going to be right in the
+[00:00:32.880 --> 00:00:39.520]   action, bringing you guys a video every single day, live from the Bull Run rally July 9 to 16.
+[00:00:39.520 --> 00:00:45.520]   And the only place to watch it is on BlackmagicShine.com. We're right here on the smoking tire.
+[00:00:45.520 --> 00:00:53.440]   Last year, the smoking tire went on the Bull Run live rally in the 2010 Ford SBT Raptor.
+[00:00:53.440 --> 00:00:58.080]   I liked it so much. I bought one. Here it is. We're going back to Bull Run this year.
+[00:00:58.080 --> 00:01:01.840]   Of course, we'll help from our friends at Blackmagic. And we're so serious about it.
+[00:01:01.840 --> 00:01:06.080]   We got two Valentine one, radar detectors. Oh yeah.
+[00:01:06.080 --> 00:01:11.680]   So we're all set up. And the reason we got two is because we're going to be going a little
+[00:01:11.680 --> 00:01:19.840]   bit faster. We got a 2011 Shelby GT500, the 550 horsepower, all aluminum V8. We are going to be
+[00:01:19.840 --> 00:01:25.840]   right in the action, bringing you guys a video every single day, live from the Bull Run rally July
+[00:01:25.840 --> 00:01:32.960]   9 to 16. And the only place to watch it is on BlackmagicShine.com. We're right here on the smoking tire.
+[00:01:32.960 --> 00:01:40.880]   Last year, the smoking tire went on the Bull Run live rally in the 2010 Ford SBT Raptor.
+[00:01:40.880 --> 00:01:45.840]   I liked it so much. I bought one. Here it is. We're going back to Bull Run this year. Of course,
+[00:01:45.840 --> 00:01:51.200]   we'll help from our friends at Blackmagic. And we're so serious about it. We got two Valentine
+[00:01:51.200 --> 00:01:58.080]   one, radar detectors. Oh yeah. So we're all set up. And the reason we got two is because we're
+[00:01:58.080 --> 00:02:06.000]   going to be going a little bit faster. We got a 2011 Shelby GT500, the 550 horsepower, all aluminum
+[00:02:06.000 --> 00:02:10.560]   V8. We are going to be right in the action, bringing you guys a video every single day,
+[00:02:11.280 --> 00:02:18.560]   live from the Bull Run rally July 9 to 16. And the only place to watch it is on BlackmagicShine.com.
+[00:02:18.560 --> 00:02:25.440]   We're right here on the smoking tire. Last year, the smoking tire went on the Bull Run live rally
+[00:02:25.440 --> 00:02:32.640]   in the 2010 Ford SBT Raptor. I liked it so much. I bought one. Here it is. We're going back to Bull Run
+[00:02:32.640 --> 00:02:36.800]   this year. Of course, we'll help from our friends at Blackmagic. And we're so serious about it.
+[00:02:36.800 --> 00:02:43.840]   We got two Valentine one, radar detectors. Oh yeah. So we're all set up.
+[00:02:43.840 --> 00:02:49.200]   And the reason we got two is because we're going to be going a little bit faster. We got a 2011
+[00:02:49.200 --> 00:02:55.920]   Shelby GT500, the 550 horsepower, all aluminum V8. We are going to be right in the action,
+[00:02:55.920 --> 00:03:00.160]   bringing you guys a video every single day, live from the Bull Run rally.
+output_txt: saving output to 'test_assets/en_3min.wav.txt'
+
+whisper_print_timings:     load time =    93.03 ms
+whisper_print_timings:     fallbacks =   0 p /   0 h
+whisper_print_timings:      mel time =    70.44 ms
+whisper_print_timings:   sample time =  1900.90 ms /  3791 runs (     0.50 ms per run)
+whisper_print_timings:   encode time =   631.12 ms /     7 runs (    90.16 ms per run)
+whisper_print_timings:   decode time =     0.00 ms /     1 runs (     0.00 ms per run)
+whisper_print_timings:   batchd time =  4037.97 ms /  3759 runs (     1.07 ms per run)
+whisper_print_timings:   prompt time =    88.94 ms /  1252 runs (     0.07 ms per run)
+whisper_print_timings:    total time =  6994.68 ms
+ggml_metal_free: deallocating

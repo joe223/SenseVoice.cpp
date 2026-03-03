@@ -1,0 +1,2 @@
+/opt/homebrew/bin/x86_64-w64-mingw32-ar qc ../../../../../lib/ggml-base.a "CMakeFiles/ggml-base.dir/ggml.c.obj" "CMakeFiles/ggml-base.dir/ggml.cpp.obj" "CMakeFiles/ggml-base.dir/ggml-alloc.c.obj" "CMakeFiles/ggml-base.dir/ggml-backend.cpp.obj" "CMakeFiles/ggml-base.dir/ggml-opt.cpp.obj" "CMakeFiles/ggml-base.dir/ggml-threading.cpp.obj" "CMakeFiles/ggml-base.dir/ggml-quants.c.obj" "CMakeFiles/ggml-base.dir/gguf.cpp.obj"
+/opt/homebrew/bin/x86_64-w64-mingw32-ranlib ../../../../../lib/ggml-base.a
